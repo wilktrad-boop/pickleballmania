@@ -53,6 +53,8 @@ Le pickleball et le padel sont les deux sports de raquette à la croissance la p
 - Les balles hors limites latérales sont out
 - Jeu physique et stratégique
 
+Pour le détail du service, des rebonds sur les vitres et du comptage, voyez ce [guide des règles du padel](https://www.vital-padel.fr/blog/2026-03-25-regles-du-padel-le-guide-complet-pour-debutants-2026/).
+
 ## Accessibilité
 
 ### Avantage pickleball
