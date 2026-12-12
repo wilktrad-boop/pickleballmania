@@ -83,8 +83,8 @@ Le PPA Tour 2026 confirme la montée en puissance du pickleball professionnel. A
 
 ### Nos recommandations produits
 
-- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=rackball-21) - **43,69 EUR** (4,8/5)
-- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=rackball-21) - **169,00 EUR**
+- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=pickleball01-21) - **43,69 EUR** (4,8/5)
+- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=pickleball01-21) - **169,00 EUR**
 
 ---
 

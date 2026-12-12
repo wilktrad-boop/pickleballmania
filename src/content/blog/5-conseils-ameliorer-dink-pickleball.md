@@ -105,9 +105,9 @@ Le dink est un coup qui paraît simple mais qui demande des heures de pratique p
 
 ### Nos recommandations produits
 
-- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=rackball-21) - **43,69 EUR** (4,8/5)
-- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=rackball-21) - **169,00 EUR**
-- [Amicoson Lot de 4 Raquettes de Pickleball - Ergonomiques en Bois, 8 Balles d'Int](https://www.amazon.fr/dp/B08P3716LC?tag=rackball-21) - **32,58 EUR** (4,4/5)
+- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=pickleball01-21) - **43,69 EUR** (4,8/5)
+- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=pickleball01-21) - **169,00 EUR**
+- [Amicoson Lot de 4 Raquettes de Pickleball - Ergonomiques en Bois, 8 Balles d'Int](https://www.amazon.fr/dp/B08P3716LC?tag=pickleball01-21) - **32,58 EUR** (4,4/5)
 
 ---
 

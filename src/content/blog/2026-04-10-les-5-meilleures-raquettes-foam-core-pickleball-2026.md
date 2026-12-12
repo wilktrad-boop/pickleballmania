@@ -33,7 +33,7 @@ La référence absolue du marché foam-core. Utilisée par Ben Johns lui-même (
 
 - **Poids** : 215–225 g | **Forme** : allongée | **Niveau** : intermédiaire à pro
 
-[Voir sur Amazon](https://www.amazon.fr/s?k=JOOLA+Ben+Johns+Perseus+pickleball&tag=rackball-21)
+[Voir sur Amazon](https://www.amazon.fr/s?k=JOOLA+Ben+Johns+Perseus+pickleball&tag=pickleball01-21)
 
 ---
 
@@ -43,7 +43,7 @@ Selkirk a intégré une technologie "Air Dynamic Throat" qui réduit la résista
 
 - **Poids** : 210–220 g | **Forme** : standard | **Niveau** : tous niveaux
 
-[Voir sur Amazon](https://www.amazon.fr/s?k=Selkirk+Vanguard+Power+Air+pickleball&tag=rackball-21)
+[Voir sur Amazon](https://www.amazon.fr/s?k=Selkirk+Vanguard+Power+Air+pickleball&tag=pickleball01-21)
 
 ---
 
@@ -53,7 +53,7 @@ La Bantam Sabre Pro est la raquette foam-core qui se rapproche le plus d'un équ
 
 - **Poids** : 218–230 g | **Forme** : standard | **Niveau** : intermédiaire
 
-[Voir sur Amazon](https://www.amazon.fr/s?k=Paddletek+Bantam+Sabre+Pro+pickleball&tag=rackball-21)
+[Voir sur Amazon](https://www.amazon.fr/s?k=Paddletek+Bantam+Sabre+Pro+pickleball&tag=pickleball01-21)
 
 ---
 
@@ -63,7 +63,7 @@ Pour découvrir les avantages du foam-core sans dépenser plus de 80 €, la Fra
 
 - **Poids** : 220–235 g | **Forme** : standard | **Niveau** : débutant à intermédiaire
 
-[Voir sur Amazon](https://www.amazon.fr/s?k=Franklin+Sports+pickleball+paddle+foam&tag=rackball-21)
+[Voir sur Amazon](https://www.amazon.fr/s?k=Franklin+Sports+pickleball+paddle+foam&tag=pickleball01-21)
 
 ---
 
@@ -73,7 +73,7 @@ Gearbox est une marque américaine encore méconnue en France mais qui monte vit
 
 - **Poids** : 212–225 g | **Forme** : allongée | **Niveau** : intermédiaire à avancé
 
-[Voir sur Amazon](https://www.amazon.fr/s?k=Gearbox+GX6+pickleball+paddle&tag=rackball-21)
+[Voir sur Amazon](https://www.amazon.fr/s?k=Gearbox+GX6+pickleball+paddle&tag=pickleball01-21)
 
 ---
 

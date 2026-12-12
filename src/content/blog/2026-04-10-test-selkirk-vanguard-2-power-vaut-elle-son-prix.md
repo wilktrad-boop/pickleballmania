@@ -71,7 +71,7 @@ La Selkirk Vanguard 2 Power s'adresse en priorité aux joueurs de **niveau inter
 
 Elle est **moins adaptée** aux joueurs très défensifs ou qui privilégient le touch et la finesse en kitchen.
 
-[Voir sur Amazon](https://www.amazon.fr/s?k=Selkirk+Vanguard+2+Power+pickleball&tag=rackball-21)
+[Voir sur Amazon](https://www.amazon.fr/s?k=Selkirk+Vanguard+2+Power+pickleball&tag=pickleball01-21)
 
 ## Nos alternatives recommandées
 
