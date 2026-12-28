@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/blog/ppa-tour-resultats-mars-2026{/}?",
+      "destination": "/blog/ppa-tour-2026-resultats-printemps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/2026-04-06-ppa-greater-zion-cup-2026-haworth-alw-et-les-johns-au-sommet{/}?",
+      "destination": "/blog/ppa-tour-2026-resultats-printemps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/2026-04-21-sacramento-open-2026-oncins-black-premier-titre{/}?",
+      "destination": "/blog/ppa-tour-2026-resultats-printemps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/2026-04-29-veolia-atlanta-pickleball-championships-2026-preview{/}?",
+      "destination": "/blog/ppa-tour-2026-resultats-printemps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/2026-04-10-les-5-meilleures-raquettes-foam-core-pickleball-2026{/}?",
+      "destination": "/blog/2026-04-06-foam-core-vs-thermoform-pickleball-quelle-construction-choisir/",
+      "statusCode": 301
+    }
+  ]
+}

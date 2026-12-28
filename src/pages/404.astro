@@ -1,0 +1,26 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta name="robots" content="noindex" />
+    <BaseHead title={`Page introuvable | ${SITE_TITLE}`} description="Cette page n'existe pas ou plus." />
+  </head>
+  <body>
+    <Header />
+    <main class="max-w-3xl mx-auto px-4 py-24">
+      <h1 class="display text-3xl md:text-5xl">Balle dehors</h1>
+      <p class="mt-5 text-lg text-soft">Cette page n'existe pas ou plus.</p>
+      <p class="mt-8 flex flex-wrap gap-6 font-semibold">
+        <a class="text-court underline underline-offset-4" href="/">Retour à l'accueil</a>
+        <a class="text-court underline underline-offset-4" href="/blog/">Tous les articles</a>
+      </p>
+    </main>
+    <Footer />
+  </body>
+</html>

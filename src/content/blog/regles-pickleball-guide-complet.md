@@ -1,110 +1,82 @@
 ---
-title: "Les règles du pickleball : tout comprendre"
-description: "Toutes les règles du pickleball expliquées simplement : service, kitchen, score en 3 chiffres, règle des 2 rebonds et fautes. Guide complet pour débutants."
+title: "Règles du pickleball : le guide complet pour débuter"
+description: "Terrain, service, règle des deux rebonds, kitchen, score et fautes : les règles du pickleball 2026 expliquées simplement, avec un schéma du terrain."
 pubDate: "2026-03-18"
+updatedDate: "2026-12-28"
 category: "debuter"
 heroImage: "../../assets/covers/regles-pickleball.webp"
 tags: ["règles", "débutant", "kitchen", "service"]
-draft: false
 ---
 
-## Les règles du pickleball en bref
+Le pickleball se joue à deux ou à quatre, avec une raquette pleine et une balle en plastique perforée. On sert en diagonale, on laisse rebondir la balle une fois de chaque côté, puis on peut jouer à la volée, sauf dans la bande de 2,13 m qui longe le filet. La partie se joue en 11 points, avec 2 points d'écart.
 
-Le pickleball combine des éléments du tennis, du badminton et du ping-pong. Voici les règles essentielles pour bien débuter.
+Voici chaque règle en détail, d'après le règlement officiel 2026 de USA Pickleball.
 
 ## Le terrain
 
-Le terrain de pickleball mesure **6,10m x 13,41m** (20 x 44 pieds), soit environ un quart d'un court de tennis. Il comprend :
+Le terrain mesure **13,41 m sur 6,10 m**, en simple comme en double. C'est la taille d'un terrain de badminton en double.
 
-- **La zone de non-volley (kitchen)** : une bande de 2,13m de chaque côté du filet
-- **Les zones de service** : droite et gauche
-- **Le filet** : à 91,4 cm au centre, 86 cm sur les côtés (plus bas qu'au tennis)
+- **La zone de non-volée**, appelée kitchen : 2,13 m de chaque côté du filet.
+- **Les carrés de service** : un à droite, un à gauche, entre la kitchen et la ligne de fond.
+- **Le filet** : 91,4 cm de haut au niveau des lignes de côté, 86,4 cm au centre.
+
+Pour tracer un terrain ou vérifier les dégagements, voyez les [dimensions du terrain de pickleball](/blog/dimensions-terrain-pickleball/).
 
 ## Le service
 
-Le service au pickleball est très spécifique :
+Vous n'avez **qu'un seul essai**. La balle part en diagonale et doit rebondir dans le carré de service opposé, au-delà de la ligne de kitchen. Une balle qui touche cette ligne est faute.
 
-1. Il se fait **à la cuillère** (mouvement du bas vers le haut)
-2. Le contact se fait **sous la taille**
-3. Le service est **en diagonale** (comme au tennis)
-4. La balle doit rebondir dans la zone de service adverse
-5. **Un seul essai** par service (pas de deuxième service)
+Deux services sont autorisés, en coup droit ou en revers :
 
-### Rotation du service
+- **Le service à la volée** : vous frappez la balle avant qu'elle touche le sol. La raquette monte, la balle est frappée au plus haut à la taille, et la tête de raquette ne dépasse pas le poignet.
+- **Le service après rebond** : vous lâchez la balle sans la pousser, elle rebondit, vous la frappez. Les trois contraintes précédentes ne s'appliquent plus. C'est le plus simple pour débuter.
 
-En double :
-- Les deux joueurs d'une équipe servent avant que le service passe à l'adversaire
-- Exception : au début du match, seul un joueur de l'équipe qui sert en premier a le droit de servir
+### Qui sert, et quand
 
-## Le comptage des points
+En double, les deux partenaires servent l'un après l'autre avant que le service passe en face. Seule exception : au tout début de la partie, l'équipe qui commence n'a qu'un seul serveur.
 
-Le système de score est unique au pickleball :
-
-- **Seule l'équipe qui sert peut marquer des points**
-- Les matchs se jouent généralement en **11 points** (avec 2 points d'écart)
-- Le score s'annonce en trois chiffres : **score serveur - score receveur - numéro du serveur**
-- Exemple : "3-5-2" signifie : équipe au service 3 points, adversaires 5 points, deuxième serveur
+En simple, on sert à droite quand son score est pair, à gauche quand il est impair.
 
 ## La règle des deux rebonds
 
-C'est LA règle clé du pickleball :
+1. Le service doit rebondir avant d'être renvoyé.
+2. Le retour doit rebondir à son tour chez l'équipe qui a servi.
+3. Ensuite, chacun peut jouer à la volée ou après un rebond.
 
-1. Quand l'équipe A sert, la balle doit **rebondir une fois** chez l'équipe B avant d'être renvoyée
-2. Le retour de service doit également **rebondir une fois** chez l'équipe A
-3. Après ces deux rebonds, les joueurs peuvent jouer en volée (sans rebond)
+C'est pour cela que l'équipe au service reste au fond après avoir servi : si elle avance trop vite, elle se retrouve à devoir laisser rebondir une balle dans ses pieds.
 
-Cette règle empêche le serveur de monter au filet immédiatement et favorise des échanges plus longs.
+## La kitchen
 
-## La zone de non-volley (kitchen)
+Dans la kitchen, ou en touchant sa ligne, **vous ne pouvez pas jouer à la volée**. L'élan compte aussi : si vous volleyez derrière la ligne et que votre mouvement vous y emmène, c'est faute.
 
-La **kitchen** est une zone de 2,13m devant le filet où les volées sont interdites :
+En revanche, vous pouvez y entrer à tout moment pour jouer une balle qui a rebondi, et y rester. L'interdiction porte sur la volée, pas sur la zone.
 
-- Vous ne pouvez **pas frapper la balle en volée** si vous êtes dans la kitchen
-- Votre élan ne doit pas vous faire entrer dans la kitchen après une volée
-- Vous pouvez entrer dans la kitchen pour jouer une balle qui a **rebondi**
-- La ligne de kitchen fait partie de la zone
+## Le score
+
+Dans le système classique, **seule l'équipe au service marque**. En double, on annonce trois chiffres : le score du serveur, celui du receveur, puis le numéro du serveur. « 3-5-2 » veut dire que l'équipe au service a 3 points, l'autre 5, et que c'est le deuxième serveur qui joue.
+
+Le règlement 2026 autorise aussi, à titre provisoire, le rally scoring, où chaque échange rapporte un point. Notre guide pour [compter les points](/blog/2026-04-10-comment-compter-les-points-au-pickleball-guide-complet/) détaille les deux systèmes avec un exemple de partie.
 
 ## Les fautes
 
-Une faute est commise quand :
+Vous perdez l'échange si :
 
-- La balle sort des limites du terrain
-- La balle ne passe pas le filet
-- Le serveur ne respecte pas les règles de service
-- Un joueur frappe en volée dans la kitchen
-- La balle touche un joueur
-- La règle des deux rebonds n'est pas respectée
+- la balle sort, ou ne passe pas le filet ;
+- elle rebondit deux fois de votre côté ;
+- vous volleyez dans la kitchen, ou votre élan vous y emmène ;
+- vous volleyez avant que les deux premiers rebonds aient eu lieu ;
+- la balle vous touche ;
+- vous touchez le filet pendant l'échange ;
+- votre service ne respecte pas les règles.
 
-## Conseils pour bien débuter
+Une balle qui touche une ligne est bonne, sauf la ligne de kitchen au service.
 
-1. **Maîtrisez le service** : c'est le coup le plus simple, profitez-en
-2. **Restez derrière la kitchen** au début, avancez progressivement
-3. **Le dink** (petit coup au-dessus du filet) est l'arme secrète du pickleball
-4. **Communiquez** avec votre partenaire en double
-5. **Visez la kitchen adverse** pour forcer vos adversaires à jouer en levée
+## Et si on joue avec d'autres règles ?
 
+En club, on adapte parfois : parties en 15 points, rally scoring pour faire tourner les joueurs, demi-terrain à deux. Mettez-vous d'accord avant le premier service.
 
-### À lire aussi
+En tournoi en France, c'est la Fédération française de tennis qui fixe le cadre. Demandez le règlement de l'épreuve à l'organisateur.
 
-- [Pickleball vs Padel : quelles différences ? Le comparatif complet](/blog/pickleball-vs-padel-differences/)
-- [Les 5 meilleures raquettes de pickleball pour débutant en 2026](/blog/meilleure-raquette-pickleball-debutant-2026/)
-- [5 conseils pour améliorer votre dink au pickleball](/blog/5-conseils-ameliorer-dink-pickleball/)
+## Sources
 
-## Conclusion
-
-Le pickleball est un sport aux règles simples mais stratégiquement riche. La règle des deux rebonds et la kitchen ajoutent une dimension tactique unique. Maintenant que vous connaissez les règles, il ne reste plus qu'à jouer !
-
-
-
-
----
-
-### Nos recommandations produits
-
-- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=pickleball01-21) - **43,69 EUR** (4,8/5)
-- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=pickleball01-21) - **169,00 EUR**
-- [Amicoson Lot de 4 Raquettes de Pickleball - Ergonomiques en Bois, 8 Balles d'Int](https://www.amazon.fr/dp/B08P3716LC?tag=pickleball01-21) - **32,58 EUR** (4,4/5)
-
----
-
-*Cet article contient des liens d'affiliation. Si vous effectuez un achat via ces liens, nous percevons une petite commission sans coût supplémentaire pour vous. Cela nous aide à maintenir ce site. Merci de votre soutien !*
+- [Règlement officiel 2026, USA Pickleball (PDF, en anglais)](https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf)

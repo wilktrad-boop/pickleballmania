@@ -1,90 +1,54 @@
 ---
-title: "Test Selkirk Vanguard 2 Power : vaut-elle son prix ?"
-description: "Test complet de la Selkirk Vanguard 2 Power : ressenti de jeu, puissance, contrôle, confort. Notre avis expert avec score et alternatives recommandées."
+title: "Selkirk Vanguard 2.0 : avis sur fiche technique"
+description: "Invikta, Epic, S2 : ce que valent les raquettes Selkirk Vanguard 2.0 sur le papier, leurs différences de forme et de poids, et laquelle choisir."
 pubDate: "2026-04-10"
+updatedDate: "2026-12-28"
 category: "tests"
-heroImage: "../../assets/blog/tests/test-selkirk-vanguard-2-power-vaut-elle-son-prix.webp"
-tags: ["selkirk", "vanguard", "test", "raquette", "équipement"]
-draft: false
+heroImage: "../../assets/covers/vanguard.webp"
+tags: ["Selkirk", "Vanguard 2.0", "raquette"]
+affiliate: true
 ---
 
-Selkirk est l'une des marques les plus respectées du pickleball américain, et la Vanguard 2 Power est son modèle phare pour les joueurs qui veulent de la puissance sans sacrifier le confort. Mais à plus de 200 €, est-elle vraiment à la hauteur ? Nous l'avons testée pendant 3 semaines pour vous donner un avis complet.
+La Vanguard 2.0 est une raquette de **contrôle**, avec une âme épaisse de 16 mm en nid d'abeilles. Elle existe en plusieurs formes, et c'est surtout la forme qui doit guider votre choix.
 
-## Fiche technique
+Je n'ai pas joué avec cette raquette. Cet avis repose sur les fiches des revendeurs. Une version précédente de cet article parlait d'un essai de trois semaines et d'une âme en mousse : c'était inexact.
 
-| Caractéristique | Valeur |
-|----------------|--------|
-| Poids | 213–224 g |
-| Longueur | 42,5 cm |
-| Largeur | 19,7 cm |
-| Épaisseur de cœur | 16 mm |
-| Matière face | Carbone FiberFlex |
-| Cœur | Foam X5 |
-| Grip | Selkirk Cushion Comfort |
-| Prix indicatif | 200–230 € |
+## Les trois formes
 
-## Première impression : une finition premium
+| Modèle | Dimensions | Poids | Profil |
+|---|---|---|---|
+| Invikta | 41,9 × 18,7 cm | 218 à 232 g | Allongée |
+| Epic | 40 × 20,3 cm | 215 à 224 g | Intermédiaire |
+| S2 (version légère) | Voir la fiche | 210 à 221 g | Large |
 
-Dès la sortie de la boîte, la Vanguard 2 Power inspire confiance. Le finish carbone mat est sobre et élégant, loin des designs criards de certains concurrents. La poignée en cuir synthétique est épaisse, légèrement texturée, et absorbe bien la transpiration. La raquette est bien équilibrée en main — ni trop lourde en tête ni trop légère.
+**Invikta** : la plus longue. De l'allonge et de la puissance, pour les anciens joueurs de tennis et le simple.
 
-Le poids de notre exemplaire de test : **219 g**, dans le milieu de la fourchette officielle. C'est idéal pour combiner puissance et maniabilité.
+**Epic** : plus courte et plus large. Le compromis le plus facile à vivre.
 
-## Test sur le terrain
+**S2** : la plus tolérante des trois. Le choix logique si vous cherchez avant tout la régularité.
 
-### Puissance : 8,5/10
+## Ce que dit la fiche
 
-La mousse Foam X5 de Selkirk est plus dense que les cœurs foam d'entrée de gamme. Le résultat : une restitution d'énergie impressionnante sur les frappes à plat. Nos drives depuis le fond ont clairement plus de vitesse qu'avec une raquette nomex standard de même poids. Les attaques au filet sont également meurtrières — la balle part vite et bas.
+**L'âme.** Un nid d'abeilles en polymère, appelé X5, d'environ 16 mm. Cette épaisseur amortit la balle et aide sur les dinks et les amorties. Ce n'est pas une raquette en mousse : voyez la [différence entre nid d'abeilles et mousse](/blog/2026-04-06-foam-core-vs-thermoform-pickleball-quelle-construction-choisir/).
 
-### Contrôle : 7,5/10
+**La face.** Du carbone tissé, avec une texture qui aide à donner de l'effet.
 
-C'est le seul bémol de la Vanguard 2 Power : comme souvent avec les raquettes orientées puissance, le contrôle fin est légèrement en retrait. Les dinks demandent plus d'attention et de touch pour rester dans la kitchen. Les joueurs qui adorent le jeu lent et précis au filet préféreront peut-être la version **Vanguard 2 Control** (même construction, cœur légèrement moins réactif).
+**Le poids.** Deux versions selon les modèles, légère et moyenne. Prenez la légère si vous jouez surtout au filet ou si votre bras est sensible.
 
-Après une semaine d'adaptation, les dinks redeviennent réguliers — mais prévoyez un temps d'adaptation si vous venez d'une raquette plus douce.
+## Vanguard 2.0, Power Air, Pro : ne pas confondre
 
-### Confort : 9/10
+Selkirk utilise le nom Vanguard pour plusieurs raquettes très différentes. La Power Air, avec son ouverture entre le manche et la tête, est orientée puissance. Les Vanguard Pro et Control sont plus récentes. Lisez le nom complet avant de commander.
 
-C'est là que Selkirk excelle. La technologie "Air Dynamic Throat" — une ouverture en V dans le manche — réduit les vibrations remontant dans le bras de façon significative. En trois semaines de tests intensifs, aucune gêne au coude ou à l'épaule. Pour les joueurs qui ont des antécédents de tennis elbow, c'est un argument décisif.
+## Pour qui ?
 
-### Vitesse de raquette : 8/10
+Pour un joueur régulier qui construit ses points au filet. La gamme commence à dater : si elle est en promotion, elle reste intéressante, sinon comparez avec les modèles récents.
 
-La forme légèrement allongée de la Vanguard 2 Power allonge le levier et facilite les swings amples. La prise en main reste néanmoins confortable pour les joueurs aux mains moyennes. En revanche, les joueurs avec de très petites mains pourraient avoir une légère difficulté sur les contre-attaques rapides.
+Pour une première raquette, il existe [moins cher et aussi adapté](/blog/meilleure-raquette-pickleball-debutant-2026/).
 
-## Score global : 8,2/10
+[Chercher la Selkirk Vanguard 2.0 sur Amazon](https://www.amazon.fr/s?k=Selkirk+Vanguard+2.0+pickleball&tag=pickleball01-21)
 
-| Critère | Note |
-|---------|------|
-| Puissance | 8,5/10 |
-| Contrôle | 7,5/10 |
-| Confort | 9/10 |
-| Vitesse | 8/10 |
-| Rapport qualité/prix | 7,5/10 |
-| **Score global** | **8,2/10** |
+## Sources
 
-## Pour qui est-elle faite ?
-
-La Selkirk Vanguard 2 Power s'adresse en priorité aux joueurs de **niveau intermédiaire à avancé** (DUPR 3.5+) qui :
-
-- Ont un style de jeu agressif et aiment prendre l'initiative
-- Souffrent ou ont souffert de douleurs au bras
-- Jouent régulièrement (3+ sessions par semaine) et veulent un outil fiable
-- Ont un budget premium et cherchent une raquette durable
-
-Elle est **moins adaptée** aux joueurs très défensifs ou qui privilégient le touch et la finesse en kitchen.
-
-[Voir sur Amazon](https://www.amazon.fr/s?k=Selkirk+Vanguard+2+Power+pickleball&tag=pickleball01-21)
-
-## Nos alternatives recommandées
-
-Si la Vanguard 2 Power ne correspond pas exactement à vos besoins, voici 3 alternatives solides :
-
-**Pour plus de contrôle :** La [JOOLA Perseus 3](/blog/meilleures-raquettes-foam-core-pickleball-puissance/) offre une face carbone plus texturée qui génère plus d'effet et de contrôle, avec une puissance comparable.
-
-**Pour moins cher :** La Paddletek Bantam Sabre Pro tourne autour de 130–150 € et offre un excellent compromis puissance/contrôle pour les joueurs qui ne veulent pas dépasser 150 €.
-
-**Pour les débutants :** Si vous débutez et hésitez sur votre première raquette, consultez notre guide [meilleure raquette pickleball débutant 2026](/blog/meilleure-raquette-pickleball-debutant-2026/) avant d'investir dans un modèle haut de gamme.
-
-## Conclusion
-
-La Selkirk Vanguard 2 Power est une excellente raquette foam-core qui justifie son positionnement premium par son confort exceptionnel et sa puissance bien calibrée. Le rapport qualité/prix reste juste si vous jouez régulièrement — sur la durée, Selkirk fabrique des raquettes qui résistent bien à l'usure. Le seul regret : un contrôle en kitchen qui demande un temps d'adaptation. Mais une fois ce cap passé, vous aurez du mal à revenir en arrière.
-
-*Liens affiliés Amazon — commission perçue sans surcoût pour l'acheteur.*
+- [Fiche Vanguard 2.0 Invikta, Rackets & Runners (en anglais)](https://racketsandrunners.ca/products/selkirk-vanguard-hybrid-2-0-invikta-midweight)
+- [Fiche Vanguard 2.0 S2, Just Paddles (en anglais)](https://www.justpaddles.com/product/selkirk-vanguard-2-0-s2-lightweight-carbon-fiber-pickleball-paddle/35329)
+- [Fiche Vanguard 2.0 Epic, Just Paddles (en anglais)](https://www.justpaddles.com/product/selkirk-vanguard-2-0-hybrid-epic-lightweight-carbon-fiber-pickleball-paddle/35880/)

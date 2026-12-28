@@ -1,20 +1,18 @@
 ---
-title: "Comment compter les points au pickleball : guide complet"
-description: "Règles de comptage des points au pickleball expliquées simplement : service, rally scoring, doubles et singles. Guide illustré avec exemples concrets."
+title: "Comment compter les points au pickleball"
+description: "Score à trois chiffres, deux serveurs, 0-0-2, rally scoring : compter les points au pickleball, avec un exemple de partie commenté."
 pubDate: "2026-04-10"
+updatedDate: "2026-12-28"
 category: "debuter"
 heroImage: "../../assets/covers/comment-compter-les-points.webp"
 tags: ["règles", "scoring", "points", "débutant", "guide"]
-draft: false
 ---
 
-Le système de comptage des points au pickleball déroute souvent les nouveaux joueurs. Pourtant, une fois la logique comprise, il devient une seconde nature. En moins de 5 minutes, ce guide vous explique tout ce qu'il faut savoir pour ne plus jamais perdre le score en cours de partie.
+**On joue en 11 points, avec 2 points d'écart, et seule l'équipe au service marque.** En double, le score s'annonce en trois chiffres : le score du serveur, celui du receveur, puis le numéro du serveur. Voici comment le lire et l'annoncer sans se tromper.
 
 ## Le principe de base : seul le serveur marque
 
-La règle fondamentale du pickleball traditionnel est simple : **seuls les joueurs qui servent peuvent marquer un point**. Si vous recevez et gagnez l'échange, vous récupérez le service — mais vous n'obtenez pas de point. Vous devrez attendre d'être à nouveau au service pour marquer.
-
-> Cette règle vient du badminton et du volleyball classique. Elle crée une tension stratégique autour du service que n'ont pas d'autres sports de raquette.
+La règle fondamentale du pickleball traditionnel est simple : **seuls les joueurs qui servent peuvent marquer un point**. Si vous recevez et gagnez l'échange, vous ne marquez pas : le service change de main, et vous pourrez marquer à votre tour.
 
 ## Annoncer le score : la séquence en 3 chiffres (doubles)
 
@@ -33,7 +31,7 @@ En double, chaque équipe dispose de **deux serveurs** par rotation. Quand le pr
 
 ### Exception : le début de partie
 
-Au tout début d'une partie, la première équipe à servir n'a qu'**un seul serveur** (pour éviter un avantage trop important). Le score commence donc à "0-0-2" — ce qui signifie que si l'équipe perd cet échange, le service passe immédiatement à l'adversaire.
+Au tout début d'une partie, la première équipe à servir n'a qu'**un seul serveur** (pour éviter un avantage trop important). Le score commence donc à "0-0-2" : si l'équipe perd cet échange, le service passe immédiatement à l'adversaire.
 
 ## Le score en simple : seulement 2 chiffres
 
@@ -77,7 +75,7 @@ La partie standard se joue en **11 points**, avec obligation de gagner par **2 p
 
 Certains clubs et formats de tournoi utilisent désormais le **rally scoring** : chaque échange rapporte un point, qu'on soit au service ou non. Ce système, emprunté au volleyball moderne, accélère les parties et rend chaque échange crucial.
 
-Le rally scoring est notamment utilisé dans la Major League Pickleball (MLP) pour rendre les matchs plus spectaculaires à la télévision. En France, la plupart des clubs jouent encore en scoring traditionnel, mais le débat est ouvert.
+Le règlement 2026 de USA Pickleball l'autorise à titre provisoire. On annonce alors deux chiffres au lieu de trois, et chaque équipe n'a qu'un seul serveur par tour de service. Demandez toujours quel système s'applique avant de commencer.
 
 Pour comprendre l'ensemble du cadre réglementaire, consultez notre [guide complet des règles du pickleball](/blog/regles-pickleball-guide-complet/).
 
@@ -96,9 +94,15 @@ Perdre un échange au pickleball peut arriver de nombreuses façons :
 Annoncer le score **avant chaque service** est une règle de fair-play fondamentale au pickleball. Si vous n'êtes pas sûr du score, il est tout à fait normal de demander à l'adversaire de le confirmer avant de servir. Voici quelques réflexes à adopter :
 
 - Toujours annoncer le score à voix haute avant de servir
-- En cas de désaccord, rejouer le point ("let") plutôt que de disputer
+- En cas de désaccord, reprendre les derniers échanges un par un jusqu'au dernier score sur lequel tout le monde est d'accord
 - Utiliser une application de score ou un tableau si la mémoire est capricieuse
 
-## Conclusion
+## À retenir
 
-Le système de points du pickleball est plus logique qu'il n'y paraît. Une fois que vous avez intégré la règle "seul le serveur marque" et la séquence en trois chiffres, vous ne perdrez plus jamais le fil d'une partie. Pratiquez l'annonce du score dès vos premières sessions — c'est un automatisme qui vient vite. Et si vous voulez progresser rapidement, travaillez aussi votre [jeu au dink](/blog/5-conseils-ameliorer-dink-pickleball/), car c'est souvent là que les points se gagnent et se perdent au service !
+Seul le serveur marque, le troisième chiffre désigne le serveur, et la partie commence à 0-0-2. Annoncez le score à voix haute avant chaque service et le réflexe viendra en deux ou trois parties.
+
+Pour le reste, voyez les [règles du pickleball](/blog/regles-pickleball-guide-complet/) et les [cinq conseils pour le dink](/blog/5-conseils-ameliorer-dink-pickleball/).
+
+## Sources
+
+- [Règlement officiel 2026, sections 4, 5 et 14, USA Pickleball (PDF, en anglais)](https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf)

@@ -1,0 +1,11 @@
+---
+import { CATEGORIES } from '../consts';
+const { current = '' } = Astro.props;
+const items = [['', 'Tous', '/blog/'], ...Object.entries(CATEGORIES).map(([k, c]) => [k, c.label, `/categorie/${k}/`])];
+---
+<nav aria-label="Catégories" class="flex flex-wrap gap-2 mb-8">
+  {items.map(([key, label, href]) => (
+    <a href={href} aria-current={key === current ? 'page' : undefined}
+      class:list={['inline-flex items-center h-10 px-4 rounded-lg text-sm font-medium border transition-colors', key === current ? 'bg-court border-court text-white' : 'bg-white border-line text-soft hover:border-court hover:text-court']}>{label}</a>
+  ))}
+</nav>

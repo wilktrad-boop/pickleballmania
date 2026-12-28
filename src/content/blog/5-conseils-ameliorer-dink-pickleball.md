@@ -1,114 +1,57 @@
 ---
-title: "5 conseils pour améliorer votre dink au pickleball"
-description: "Le dink est le coup le plus important au pickleball. Découvrez 5 conseils pratiques pour maîtriser ce geste technique essentiel et améliorer votre jeu au filet."
+title: "Le dink au pickleball : 5 conseils pour progresser"
+description: "Position, geste, cible, hauteur, patience : cinq réglages pour un dink plus régulier, avec des exercices seul, à deux et en match."
 pubDate: "2026-03-17"
+updatedDate: "2026-12-28"
 category: "conseils"
 heroImage: "../../assets/covers/dink.webp"
 tags: ["technique", "dink", "entraînement", "progression"]
-draft: false
 ---
 
-## Pourquoi le dink est crucial au pickleball
+Le dink est une balle douce, jouée près du filet, qui **retombe dans la kitchen adverse**. L'adversaire ne peut pas la volleyer depuis la zone et doit la jouer de bas en haut : il lui est difficile d'attaquer.
 
-Le dink — ce petit coup doux juste au-dessus du filet — est considéré comme le coup le plus important du pickleball. Il neutralise la puissance adverse et crée des ouvertures. Voici comment le perfectionner.
+## 1. Descendez avec les jambes
 
-## 1. Adoptez la bonne position
+Pieds plus larges que les épaules, genoux fléchis, poids vers l'avant du pied, raquette devant vous. L'erreur la plus courante est de se pencher en avant : on perd l'équilibre et la balle suivante.
 
-La base d'un bon dink commence par le placement :
+## 2. Poussez depuis l'épaule
 
-- **Pieds écartés** à la largeur des épaules
-- **Genoux fléchis** : vous devez être bas, pas penché en avant
-- **Raquette devant vous** à hauteur de la taille
-- **Poids sur l'avant des pieds** pour réagir rapidement
+Le bras fait un petit mouvement de balancier. Le poignet ne casse pas et la main reste souple. Touchez la balle **devant vous**, jamais à côté du corps.
 
-L'erreur la plus courante : se pencher en avant au lieu de fléchir les genoux. Cela déséquilibre et réduit le contrôle.
+Un bon repère : votre raquette ne passe pas derrière votre hanche, et finit sa course en direction de la cible.
 
-## 2. Utilisez votre épaule, pas votre poignet
+## 3. Choisissez une cible
 
-Le mouvement du dink doit venir de l'épaule :
+- **Les pieds** : l'adversaire joue bas et vers le haut.
+- **Le côté revers** : souvent moins sûr.
+- **La diagonale** : plus de longueur, et un filet plus bas au milieu.
 
-- **Bras tendu** mais décontracté
-- **Mouvement pendulaire** depuis l'épaule
-- **Le poignet reste fixe** : pas de rotation
-- **Contact devant le corps** : ne laissez pas la balle vous dépasser
+Changez de cible de temps en temps, sans chercher la ligne.
 
-Un dink au poignet est imprévisible et inconsistant. Le mouvement d'épaule donne régularité et précision.
+## 4. Réglez la hauteur
 
-## 3. Visez les pieds de l'adversaire
+Une balle trop haute se fait attaquer, une balle trop basse finit dans le filet. Visez **10 à 20 cm au-dessus du filet** pour commencer, et baissez avec la régularité. L'important est que la balle redescende déjà quand elle passe de l'autre côté.
 
-Le placement du dink est aussi important que la technique :
+**Exercice** : tendez une ficelle 20 cm au-dessus du filet et faites passer les balles entre les deux.
 
-- **Les pieds** : force l'adversaire à jouer bas, rendant la contre-attaque difficile
-- **Le revers** : la majorité des joueurs sont moins à l'aise en revers
-- **Les angles croisés** : allongent la distance et créent des ouvertures
-- **Variez** : ne soyez pas prévisible, alternez les cibles
+## 5. Attendez la bonne balle
 
-## 4. Contrôlez la hauteur au-dessus du filet
+Le dink prépare le point, il le termine rarement. Continuez jusqu'à recevoir une balle nettement plus haute que le filet. C'est celle-là qu'il faut accélérer.
 
-Le dink parfait passe juste au-dessus du filet :
+Perdre l'échange par impatience est la faute la plus fréquente à ce jeu. Comptez dans votre tête : pas d'attaque avant le cinquième dink.
 
-- **Trop haut** : l'adversaire peut frapper en attaque (speed-up)
-- **Trop bas** : la balle finit dans le filet
-- **L'idéal** : 5 à 15 cm au-dessus du filet
+## S'entraîner
 
-### Exercice pratique
+**Seul, contre un mur.** Tracez une ligne à 86 cm du sol, placez-vous à 2 m et enchaînez les balles douces juste au-dessus, avec un rebond.
 
-Placez une corde ou un élastique 15 cm au-dessus du filet. Entraînez-vous à faire passer la balle entre le filet et la corde. 10 minutes par session suffisent pour progresser rapidement.
+**À deux, en diagonale.** Chacun juste derrière sa ligne de kitchen, dinks croisés uniquement. Comptez la plus longue série, puis essayez de la battre.
 
-## 5. La patience est une arme
+**En match.** Jouez jusqu'à 7 points en n'utilisant que les deux kitchens. Toute balle qui rebondit au-delà est faute.
 
-Le dink est un jeu de patience :
+## Dink, drop, reset : ne pas confondre
 
-- **Ne cherchez pas le point gagnant** avec un dink
-- **Attendez l'erreur adverse** ou le dink trop haut pour attaquer
-- Enchaîner **10, 15, 20 dinks** avant de trouver l'ouverture est normal
-- **Le premier qui s'impatiente perd** généralement l'échange
+- **Le dink** se joue près du filet.
+- **Le drop** est la même idée, mais depuis le fond du terrain.
+- **Le reset** amortit une balle rapide pour calmer l'échange.
 
-### L'état d'esprit du dink
-
-Considérez chaque dink comme une question posée à l'adversaire. À chaque échange, vous testez sa patience, sa technique et son placement. C'est un duel mental autant que physique.
-
-## Exercices d'entraînement
-
-### Solo (contre un mur)
-
-1. Placez-vous à 2 mètres d'un mur
-2. Dinkez la balle en continu avec un rebond
-3. Objectif : 50 dinks consécutifs sans faute
-
-### En duo (cross-court)
-
-1. Placez-vous chacun dans la kitchen en diagonale
-2. Dinkez en cross uniquement
-3. Objectif : rallyes de 30+ coups
-
-### En match
-
-1. Jouez des sets où seuls les points gagnés au filet comptent
-2. Interdisez les frappes puissantes pendant 10 minutes
-
-
-### À lire aussi
-
-- [Les 5 meilleures raquettes de pickleball pour débutant en 2026](/blog/meilleure-raquette-pickleball-debutant-2026/)
-- [Pickleball vs Padel : quelles différences ? Le comparatif complet](/blog/pickleball-vs-padel-differences/)
-- [Les règles du pickleball : guide complet pour bien débuter](/blog/regles-pickleball-guide-complet/)
-
-## Conclusion
-
-Le dink est un coup qui paraît simple mais qui demande des heures de pratique pour être maîtrisé. Intégrez ces 5 conseils dans vos entraînements et vous verrez une nette amélioration de votre jeu au filet. N'oubliez pas : au pickleball, la patience l'emporte sur la puissance !
-
-
-
-
----
-
-### Nos recommandations produits
-
-- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=pickleball01-21) - **43,69 EUR** (4,8/5)
-- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=pickleball01-21) - **169,00 EUR**
-- [Amicoson Lot de 4 Raquettes de Pickleball - Ergonomiques en Bois, 8 Balles d'Int](https://www.amazon.fr/dp/B08P3716LC?tag=pickleball01-21) - **32,58 EUR** (4,4/5)
-
----
-
-*Cet article contient des liens d'affiliation. Si vous effectuez un achat via ces liens, nous percevons une petite commission sans coût supplémentaire pour vous. Cela nous aide à maintenir ce site. Merci de votre soutien !*
+Une fois le geste en place, apprenez à [vous installer à la ligne de kitchen](/blog/2026-04-06-strategie-kitchen-au-pickleball-maitriser-la-zone-des-7-pieds/).

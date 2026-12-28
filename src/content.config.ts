@@ -13,6 +13,8 @@ const blog = defineCollection({
 			heroImage: z.optional(image()),
 			category: z.enum(['actualites', 'tests', 'conseils', 'equipement', 'debuter']).default('actualites'),
 			tags: z.array(z.string()).default([]),
+			affiliate: z.boolean().default(false),
+			diagram: z.boolean().default(false),
 			author: z.string().default('Pickleball Mania'),
 			affiliateProducts: z.array(z.object({
 				name: z.string(),

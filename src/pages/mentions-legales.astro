@@ -1,0 +1,36 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { LEGAL, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <BaseHead title={`Mentions légales | ${SITE_TITLE}`} description="Éditeur, hébergeur, liens d'affiliation et images du site Pickleball Mania." />
+  </head>
+  <body>
+    <Header />
+    <main class="max-w-3xl mx-auto px-4 py-8">
+      <Breadcrumbs items={[{ label: 'Mentions légales' }]} />
+      <h1 class="display text-3xl md:text-5xl mb-8">Mentions légales</h1>
+      <div class="prose max-w-none">
+        <h2>Éditeur</h2>
+        <p>Le site pickleballmania.fr est édité par {LEGAL.publisher} ({LEGAL.status}).<br />Directeur de la publication : {LEGAL.publisher}.<br />Contact : <a href={`mailto:${LEGAL.email}`}>{LEGAL.email}</a></p>
+        <h2>Hébergement</h2>
+        <p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis, vercel.com</p>
+        <h2>Liens d'affiliation</h2>
+        <p>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Vous ne payez pas plus cher. Les pages concernées le signalent sous leur titre.</p>
+        <h2>Contenus et images</h2>
+        <p>Les articles citent leurs sources en bas de page. Les images d'illustration sont générées par intelligence artificielle et signalées comme telles. Elles ne représentent ni un produit ni un joueur précis.</p>
+        <p>Une erreur ? Écrivez-moi, je corrige.</p>
+        <h2>Propriété intellectuelle</h2>
+        <p>Les textes du site ne peuvent pas être reproduits sans autorisation. Les marques citées appartiennent à leurs propriétaires, avec lesquels le site n'a aucun lien.</p>
+        <p>Voir aussi la <a href="/politique-confidentialite/">politique de confidentialité</a>.</p>
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

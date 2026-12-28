@@ -1,86 +1,54 @@
 ---
-title: "Pickleball en France : boom historique en 2026"
-description: "Le pickleball explose en France en 2026 : +300 % de licenciés, 850 terrains, 200 clubs. Découvrez pourquoi ce sport de raquette conquiert tous les publics."
+title: "Pickleball en France : où en est-on en 2026 ?"
+description: "Combien de joueurs, quelle fédération, où jouer : l'état du pickleball en France en 2026, avec des chiffres sourcés."
 pubDate: "2026-03-20"
+updatedDate: "2026-12-28"
 category: "actualites"
-heroImage: "../../assets/blog/actualites/pickleball-en-france-boom-historique-en-2026.webp"
-tags: ["pickleball France", "croissance", "sport tendance"]
-draft: false
+heroImage: "../../assets/covers/pickleball-france.webp"
+tags: ["pickleball France", "FFT", "clubs", "licence"]
 ---
 
-## Le pickleball : phénomène mondial arrivé en France
+Début 2026, le pickleball comptait environ **30 000 pratiquants en France, dont 3 500 licenciés**. C'est encore un petit sport, mais il a désormais une fédération officielle : l'État en a confié la délégation à la **Fédération française de tennis**.
 
-Le pickleball, ce sport de raquette né aux États-Unis en 1965, connaît une croissance fulgurante en France depuis 2024. Avec plus de 15 000 pratiquants recensés début 2026, la progression est spectaculaire.
+Une version précédente de cet article donnait des chiffres bien plus élevés sur les terrains et les clubs. Je n'ai pas pu en retrouver la source, ils ont été retirés.
 
-## Les chiffres qui impressionnent
+## Les chiffres disponibles
 
-La Fédération Française de Tennis, qui gère le pickleball en France, annonce des chiffres records :
+| Donnée | Valeur | Source |
+|---|---|---|
+| Pratiquants | Environ 30 000 | SportBusiness.Club, janvier 2026 |
+| Licenciés | Environ 3 500, dont près de la moitié de femmes | SportBusiness.Club, janvier 2026 |
+| Licences pickleball FFT | 1 750 au 22 septembre 2025 | Statistiques FFT |
+| Clubs FFT avec une activité pickleball | Environ 50 | Veolia, partenaire de la FFT, janvier 2026 |
 
-- **+300%** de licenciés entre 2024 et 2026
-- **850** terrains de pickleball recensés en France
-- **200+** clubs proposant des sessions régulières
-- **12** tournois nationaux programmés en 2026
+Les deux nombres de licences ne se contredisent pas forcément : ils n'ont ni la même date ni, sans doute, le même périmètre. On joue aussi au pickleball hors de la FFT.
 
-## Pourquoi un tel engouement ?
+## Pourquoi la délégation compte
 
-Le pickleball séduit par sa simplicité d'accès et son aspect social :
+Plusieurs fédérations étaient candidates, dont celle de badminton. Depuis janvier 2026, c'est la FFT qui organise les compétitions officielles et délivre les titres.
 
-### Facile à apprendre
+Concrètement, pour vous :
 
-Contrairement au tennis, les règles du pickleball sont simples et le terrain plus petit. Un débutant peut s'amuser dès la première séance. Le service se fait à la cuillère, ce qui réduit la barrière technique.
+- un **calendrier de tournois** homologués, classés K25, K100 et K250 ;
+- des **niveaux** communs : 3.0, 4.0 et 5.0 ;
+- des clubs de tennis qui ouvrent des créneaux, souvent sur des courts existants.
 
-### Accessible à tous les âges
+## Quel premier tournoi ?
 
-Le terrain mesure 6,10 x 13,41 mètres (un tiers d'un court de tennis). Les déplacements sont réduits, ce qui rend le sport accessible aux seniors comme aux enfants. On voit régulièrement des parties intergénérationnelles.
+Le **K25** est fait pour ça : une demi-journée ou une soirée, en double uniquement, avec trois matchs garantis. Aucun niveau minimum n'est demandé.
 
-### Un sport social
+## Où jouer ?
 
-Le pickleball se joue majoritairement en double, favorisant les échanges et la convivialité. Les parties sont courtes (15-20 minutes) ce qui permet de multiplier les partenaires.
+1. Cherchez « pickleball » avec le nom de votre ville et de votre département : beaucoup de sections sont récentes et peu référencées.
+2. Appelez les clubs de tennis proches, même s'ils n'affichent rien.
+3. Regardez du côté des associations de badminton et des gymnases municipaux.
+4. Rien autour de vous ? Un gymnase avec un terrain de badminton suffit : voici [comment y tracer un terrain](/blog/dimensions-terrain-pickleball/).
 
-### Équipement abordable
+La première séance est souvent gratuite et la raquette prêtée. Demandez avant d'acheter.
 
-Une raquette débutant coûte entre 30 et 60 euros, et un pack de balles moins de 15 euros. Comparée au tennis ou au padel, la mise de départ est très raisonnable.
+## Sources
 
-## Où jouer au pickleball en France ?
-
-Les principales villes équipées en 2026 :
-
-- **Paris** : 8 centres avec terrains dédiés
-- **Lyon** : 5 clubs actifs
-- **Marseille** : 4 terrains outdoor
-- **Bordeaux** : 3 clubs + terrains municipaux
-- **Toulouse, Nice, Nantes** : clubs en plein développement
-
-## L'avenir du pickleball en France
-
-La FFT a annoncé un plan de développement ambitieux pour 2026-2028 :
-
-1. **Installation de 500 terrains supplémentaires** dans les collectivités
-2. **Formation de 300 moniteurs certifiés**
-3. **Intégration dans les programmes scolaires** comme sport de découverte
-4. **Organisation des premiers Championnats de France officiels** en 2027
-
-
-### À lire aussi
-
-- [PPA Tour 2026 : les résultats marquants de mars](/blog/ppa-tour-resultats-mars-2026/)
-- [Les 5 meilleures raquettes de pickleball pour débutant en 2026](/blog/meilleure-raquette-pickleball-debutant-2026/)
-
-## Conclusion
-
-Le pickleball n'est plus un sport confidentiel en France. Sa croissance rapide, son accessibilité et son aspect social en font le sport de raquette idéal pour tous ceux qui cherchent une activité fun et conviviale. Si vous n'avez pas encore essayé, c'est le moment !
-
-
-
-
----
-
-### Nos recommandations produits
-
-- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=pickleball01-21) - **43,69 EUR** (4,8/5)
-- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=pickleball01-21) - **169,00 EUR**
-- [Amicoson Lot de 4 Raquettes de Pickleball - Ergonomiques en Bois, 8 Balles d'Int](https://www.amazon.fr/dp/B08P3716LC?tag=pickleball01-21) - **32,58 EUR** (4,4/5)
-
----
-
-*Cet article contient des liens d'affiliation. Si vous effectuez un achat via ces liens, nous percevons une petite commission sans coût supplémentaire pour vous. Cela nous aide à maintenir ce site. Merci de votre soutien !*
+- [La FFT décroche la délégation, SportBusiness.Club, 2 janvier 2026](https://www.sportbusiness.club/?p=190169)
+- [Statistiques de l'année sportive 2025, FFT (PDF)](https://guidedudirigeant.fft.fr/wp-content/uploads/2026/05/Statistiques-a-lissue-de-lannee-sportive_2025.pdf)
+- [Guide d'organisation des tournois, FFT, janvier 2026 (PDF)](https://guidedudirigeant.fft.fr/wp-content/uploads/2026/01/Guide-organisation-tournoi-de-pickleball-FFT-2025-2026-Janvier-2026.pdf)
+- [Veolia et le pickleball en France, 29 janvier 2026](https://www.veolia.com/fr/nos-medias/actualites/veolia-accompagne-lessor-du-pickleball-france-sengage-sport-durable)

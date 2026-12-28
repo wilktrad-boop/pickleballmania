@@ -134,3 +134,8 @@ body {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+@media (max-width: 640px) {
+  /* Les tableaux larges défilent dans leur cadre au lieu d'élargir la page */
+  .prose table { display: block; overflow-x: auto; font-size: 0.875rem; }
+  .prose th, .prose td { padding: 0.625rem 0.75rem; }
+}

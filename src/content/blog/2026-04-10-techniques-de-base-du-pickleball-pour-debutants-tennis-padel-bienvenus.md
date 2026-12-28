@@ -1,100 +1,68 @@
 ---
-title: "Techniques de base du pickleball pour débutants (tennis & padel bienvenus)"
-description: "Maîtrisez les techniques fondamentales du pickleball : service, dink, volée, troisième coup. Guide idéal pour les joueurs venant du tennis ou du padel."
+title: "Les techniques de base du pickleball"
+description: "Service, retour, troisième balle, dink et volée : les cinq coups à apprendre pour débuter au pickleball, dans l'ordre où ils arrivent dans un échange."
 pubDate: "2026-04-10"
+updatedDate: "2026-12-28"
 category: "debuter"
-heroImage: "../../assets/blog/debuter/techniques-de-base-du-pickleball-pour-debutants-te.webp"
-tags: ["technique", "débutant", "service", "dink", "tennis", "padel"]
-draft: false
+heroImage: "../../assets/covers/techniques-de-base.webp"
+tags: ["technique", "débutant", "service", "dink", "volée"]
 ---
 
-Vous venez du tennis, du padel ou du ping-pong ? Bonne nouvelle : vos réflexes de raquette vous donnent une vraie longueur d'avance au pickleball. Mais attention — certains automatismes peuvent aussi vous piéger. Ce guide vous montre les techniques fondamentales à maîtriser pour progresser rapidement, que vous débutiez de zéro ou que vous ayez déjà une expérience dans un sport de raquette.
+Cinq coups suffisent pour jouer une vraie partie : le service, le retour, la troisième balle, le dink et la volée. Les voici dans l'ordre où ils se présentent dans un échange en double.
 
-## 1. Le service : simple mais stratégique
+## La position de départ
 
-Le service au pickleball est obligatoirement effectué **en dessous de la ceinture**, en coup droit, de façon diagonale. Contrairement au tennis, il n'existe pas de second service — si vous ratez, vous perdez simplement le service.
+Pieds un peu plus larges que les épaules, genoux souples, raquette devant vous à hauteur du ventre. Revenez à cette position après chaque frappe. Tenez la raquette sans serrer : une main crispée renvoie la balle trop loin.
 
-### Les règles à respecter absolument
+## 1. Le service
 
-- Les deux pieds doivent rester **derrière la ligne de fond** au moment du service
-- La frappe doit se faire **en dessous du niveau de la ceinture** (le poignet doit être plus bas que la tête de raquette)
-- La balle doit atterrir dans la **zone de service diagonale** (pas dans la kitchen)
+Vous servez en diagonale, par en dessous, en coup droit ou en revers. Une seule tentative.
 
-### Ce que les joueurs de tennis font souvent mal
+Le plus simple pour commencer est le **service après rebond** : lâchez la balle, laissez-la rebondir, frappez-la. Si vous frappez avant le rebond, la balle doit être à la taille au plus haut, la raquette doit monter, et sa tête rester sous le poignet.
 
-Les tennismen ont tendance à servir trop fort et à monter au filet immédiatement. Au pickleball, la stratégie est inverse : un service placé mais pas forcément puissant, suivi d'un **troisième coup drop** pour rejoindre le filet progressivement.
+**Le but** : une balle profonde et régulière. Pas un point direct.
 
-## 2. Le dink : l'arme secrète des bons joueurs
+## 2. Le retour de service
 
-Le dink est le coup le plus caractéristique du pickleball — et le plus difficile à maîtriser pour les joueurs venant du tennis. Il s'agit d'une frappe douce, contrôlée, qui fait passer la balle juste au-dessus du filet pour la faire retomber dans la kitchen adverse.
+Laissez rebondir, puis renvoyez **haut et profond**, au milieu si possible. Une balle lente et longue vous donne le temps de rejoindre la ligne de kitchen.
 
-### Pourquoi le dink est-il si important ?
+**Le but** : garder l'équipe au service au fond, et prendre le filet avant elle.
 
-Parce que la zone de non-volée (kitchen) fait 2,13 mètres de profondeur de chaque côté du filet. Quand les deux équipes sont installées au filet, le jeu se transforme en **échange de dinks patients** — et c'est celui qui commet l'erreur en premier qui perd l'échange.
+## 3. La troisième balle
 
-### Comment frapper un bon dink
+L'équipe qui a servi est au fond, l'autre est installée au filet. Deux choix :
 
-- Genou fléchi, centre de gravité bas
-- Prise relâchée (grip pressure 4/10 — comme tenir un oiseau sans l'écraser)
-- Mouvement de bras minimal : c'est l'avant-bras qui guide, pas le poignet
-- Objectif : faire atterrir la balle dans la **moitié avant de la kitchen adverse**
+- **L'amortie, ou drop** : une balle souple, en cloche, qui retombe dans la kitchen adverse. Difficile à attaquer, elle vous permet d'avancer.
+- **La frappe à plat, ou drive** : utile sur un retour court, surtout si l'adversaire bouge encore.
 
-Pour progresser rapidement sur ce coup, consultez nos [5 conseils pour améliorer votre dink](/blog/5-conseils-ameliorer-dink-pickleball/).
+L'amortie est le coup le plus dur à acquérir. Entraînez-la d'abord depuis le milieu du terrain, puis reculez.
 
-## 3. La volée : les réflexes du tennis vous aident ici
+## 4. Le dink
 
-Bonne nouvelle pour les tennismen et les padelistes : la volée au pickleball ressemble à ce que vous connaissez déjà. Quelques différences importantes cependant :
+Une balle douce jouée près du filet, qui retombe dans la kitchen adverse. Le geste vient de l'épaule, le poignet reste stable, et vous fléchissez les jambes plutôt que le dos.
 
-- **Jamais de volée dans la kitchen** (zone de non-volée) — c'est une faute immédiate
-- La volée se joue **loin du corps**, bras tendu, pour avoir plus de contrôle
-- Évitez les armés prononcés : au pickleball, le tempo est plus rapide et les espaces sont plus petits
+Les détails et les exercices sont dans [cinq conseils pour améliorer votre dink](/blog/5-conseils-ameliorer-dink-pickleball/).
 
-### La transition padel → pickleball
+## 5. La volée
 
-Si vous venez du padel, vous avez l'habitude des petits espaces et des échanges rapides au filet. Excellent point de départ ! La principale adaptation : au pickleball, la balle rebondit beaucoup moins (c'est une balle en plastique ajourée), donc vos timing de frappe doivent être revus à la hausse — frappez **plus tôt** qu'au padel.
+À la ligne de kitchen, frappez **devant vous, avec un geste très court**. Pas de préparation derrière l'épaule : vous n'avez pas le temps. Contre une balle rapide, contentez-vous de bloquer.
 
-## 4. Le troisième coup drop : le coup qui change tout
+Attention aux pieds : ni sur la ligne, ni emportés dans la zone après la frappe.
 
-Le "troisième coup drop" est probablement le concept le plus important à comprendre pour passer du niveau débutant au niveau intermédiaire.
+## Si vous venez d'un autre sport
 
-### Pourquoi "troisième coup" ?
+| Vous venez du | Votre atout | Votre piège |
+|---|---|---|
+| Tennis | Coup droit, volée | Grands gestes, rester au fond |
+| Padel | Jeu au filet, double | Attendre un rebond sur la vitre |
+| Badminton | Réflexes, poignet vif | Trop de poignet sur les dinks |
+| Tennis de table | Main rapide, effets | Se tenir trop loin de la balle |
 
-La séquence typique d'un échange en double est :
-1. Le service
-2. Le retour de service (l'équipe qui reçoit renvoie depuis la ligne de fond)
-3. **Le troisième coup** — joué par l'équipe qui sert
+## Un programme pour vos quatre premières séances
 
-Au moment du troisième coup, l'équipe qui reçoit est déjà au filet (elle a avancé après son retour de service). L'équipe qui sert, elle, est encore au fond. Le troisième coup drop consiste à envoyer une balle **douce et liftée** qui tombe dans la kitchen adverse — forçant l'adversaire à frapper une balle basse, incapable d'attaquer.
+1. Service et retour, sans compter les points.
+2. Dinks, puis petites parties limitées aux deux kitchens.
+3. Amorties depuis le milieu du terrain.
+4. Parties complètes, avec un seul objectif : monter après chaque retour.
 
-### Comment l'entraîner
-
-- Commencez depuis la ligne de milieu (transition zone) avant de le jouer depuis le fond
-- Visez le centre de la kitchen pour maximiser le filet comme protection
-- Acceptez de rater : c'est le coup le plus difficile du pickleball, même les pros le ratent souvent
-
-## 5. Le positionnement : la règle des deux lignes
-
-Au pickleball, il existe deux positions clés :
-
-- **La ligne de fond** : votre position de départ au service et lors du retour adverse
-- **La ligne de kitchen (NVZ)** : la position dominante où vous voulez vous retrouver le plus vite possible
-
-L'objectif de chaque équipe est de **rejoindre le filet** tout en forçant l'adversaire à rester au fond. Comprendre ce principe change radicalement votre façon de jouer.
-
-Pour maîtriser l'ensemble des [règles du pickleball](/blog/regles-pickleball-guide-complet/) et comprendre pourquoi ces positions sont si importantes, notre guide complet vous donnera toutes les bases.
-
-## La grande différence avec le tennis et le padel
-
-| Aspect | Tennis | Padel | Pickleball |
-|--------|--------|-------|------------|
-| Surface de jeu | Grande | Moyenne | Petite (13,4 × 6,1 m) |
-| Rebond de balle | Fort | Moyen (mur) | Faible |
-| Filet | 91 cm au centre | 88 cm | 86 cm au centre |
-| Zone interdite | Aucune | Aucune | Kitchen (2,13 m) |
-| Vitesse de jeu | Rapide | Très rapide | Variable |
-
-Le pickleball est plus lent que le padel en termes de vitesse de déplacement, mais les échanges au filet peuvent être fulgurants. La patience et le placement priment souvent sur la puissance brute.
-
-## Conclusion
-
-Que vous veniez du tennis, du padel ou que vous débutiez de zéro, le pickleball est un sport qui récompense la régularité et la précision bien plus que la force. Concentrez-vous sur le service contrôlé, le dink patient et le troisième coup drop — ces trois éléments représentent 80 % de ce qui fait la différence entre les niveaux. La meilleure façon de progresser ? Jouer régulièrement et ne pas avoir peur de s'inscrire dans un club où des joueurs plus expérimentés pourront vous guider en situation réelle.
+Il ne reste qu'à [compter les points](/blog/2026-04-10-comment-compter-les-points-au-pickleball-guide-complet/).

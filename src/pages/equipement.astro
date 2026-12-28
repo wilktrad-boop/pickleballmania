@@ -1,93 +1,82 @@
 ---
+import { Image } from 'astro:assets';
+import paddles from '../assets/covers/raquette-debutant.webp';
+import balls from '../assets/covers/choisir-balle.webp';
 import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
+
+const search = (q: string) => `https://www.amazon.fr/s?k=${encodeURIComponent(q)}&tag=pickleball01-21`;
+const link = 'font-semibold text-court underline underline-offset-4 hover:text-court-dark transition-colors';
 ---
 
 <!doctype html>
 <html lang="fr">
   <head>
-    <BaseHead title={`Équipement Pickleball | ${SITE_TITLE}`} description="Guide d'équipement pickleball : raquettes, balles, filets et accessoires testés et comparés." />
+    <BaseHead title={`Équipement de pickleball : que faut-il pour jouer ? | ${SITE_TITLE}`} description="Raquette, balles, filet, chaussures : le matériel utile pour jouer au pickleball, dans l'ordre d'importance, et ce qui peut attendre." image={paddles} />
   </head>
-  <body class="bg-slate-50 text-slate-900">
+  <body>
     <Header />
-    <main class="max-w-6xl mx-auto px-4 py-12">
+    <main class="max-w-6xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ label: 'Équipement' }]} />
-      <h1 class="text-3xl font-bold mb-3">Guide Équipement Pickleball</h1>
-      <p class="text-slate-500 mb-10 max-w-2xl">
-        Retrouvez notre sélection des meilleurs équipements de pickleball, testés et comparés.
-      </p>
+      <h1 class="display text-3xl md:text-5xl max-w-3xl">L'équipement pour jouer au pickleball</h1>
+      <p class="mt-5 max-w-2xl text-lg leading-7 text-soft">Une raquette, des balles adaptées au sol et de bonnes chaussures. Le reste peut attendre, surtout si votre club prête le matériel.</p>
+      <p class="mt-4 max-w-2xl text-sm text-muted">Page avec liens affiliés : en tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous. Les prix changent souvent, ils sont à voir sur Amazon.</p>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-white rounded-2xl border border-slate-200 p-6 hover:shadow-md transition-shadow">
-          <div class="text-4xl mb-4 text-center">🏓</div>
-          <h3 class="text-xl font-bold mb-2 text-center">Raquettes (Paddles)</h3>
-          <p class="text-slate-500 text-sm mb-4">De la raquette débutant à la raquette compétition, trouvez celle qui vous correspond.</p>
-          <div class="space-y-3">
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">Selkirk Power Air</span>
-              <span class="text-primary-700 font-bold text-sm">199 &euro;</span>
-            </div>
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">JOOLA Ben Johns</span>
-              <span class="text-primary-700 font-bold text-sm">179 &euro;</span>
-            </div>
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">Head Radical Tour</span>
-              <span class="text-primary-700 font-bold text-sm">149 &euro;</span>
-            </div>
-          </div>
+      <section class="mt-12 grid md:grid-cols-2 gap-8 md:gap-12 md:items-center">
+        <figure>
+          <Image src={paddles} alt="" width={900} height={506} loading="eager" class="w-full aspect-video object-cover rounded-xl" />
+          <figcaption class="mt-2 text-sm text-muted">Illustration générée par IA</figcaption>
+        </figure>
+        <div>
+          <h2 class="display text-2xl md:text-3xl">La raquette</h2>
+          <p class="mt-4 text-soft leading-7">Pour commencer : large, entre 215 et 235 g, avec une âme de 14 à 16 mm. Un set de deux raquettes suffit pour savoir si le sport vous plaît.</p>
+          <ul class="mt-5 space-y-3">
+            <li><a class={link} href="/blog/meilleure-raquette-pickleball-debutant-2026/">Choisir sa première raquette</a></li>
+            <li><a class={link} href="/blog/2026-04-06-foam-core-vs-thermoform-pickleball-quelle-construction-choisir/">Mousse ou thermoformée</a></li>
+            <li><a class={link} href="https://www.amazon.fr/dp/B0F6CJRQ1V?tag=pickleball01-21" rel="sponsored nofollow noopener" target="_blank">Set Amazon Basics de 2 raquettes, sur Amazon</a></li>
+          </ul>
         </div>
+      </section>
 
-        <div class="bg-white rounded-2xl border border-slate-200 p-6 hover:shadow-md transition-shadow">
-          <div class="text-4xl mb-4 text-center">👟</div>
-          <h3 class="text-xl font-bold mb-2 text-center">Chaussures</h3>
-          <p class="text-slate-500 text-sm mb-4">Les chaussures adaptées au pickleball pour un bon maintien et une adhérence optimale.</p>
-          <div class="space-y-3">
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">Nike Court Air Zoom</span>
-              <span class="text-primary-700 font-bold text-sm">119 &euro;</span>
-            </div>
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">ASICS Gel-Renma</span>
-              <span class="text-primary-700 font-bold text-sm">89 &euro;</span>
-            </div>
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">K-Swiss Express Light</span>
-              <span class="text-primary-700 font-bold text-sm">79 &euro;</span>
-            </div>
-          </div>
+      <section class="mt-16 grid md:grid-cols-2 gap-8 md:gap-12 md:items-center">
+        <figure class="md:order-2">
+          <Image src={balls} alt="" width={900} height={506} class="w-full aspect-video object-cover rounded-xl" />
+          <figcaption class="mt-2 text-sm text-muted">Illustration générée par IA</figcaption>
+        </figure>
+        <div>
+          <h2 class="display text-2xl md:text-3xl">Les balles</h2>
+          <p class="mt-4 text-soft leading-7">26 gros trous en salle, 40 petits trous dehors. Comptez-en six pour jouer à quatre sans vous arrêter.</p>
+          <ul class="mt-5 space-y-3">
+            <li><a class={link} href="/blog/quelle-balle-pickleball-choisir/">Quelle balle choisir</a></li>
+            <li><a class={link} href={search('balle pickleball extérieur 40 trous')} rel="sponsored nofollow noopener" target="_blank">Balles d'extérieur, sur Amazon</a></li>
+            <li><a class={link} href={search('balle pickleball intérieur 26 trous')} rel="sponsored nofollow noopener" target="_blank">Balles d'intérieur, sur Amazon</a></li>
+          </ul>
         </div>
+      </section>
 
-        <div class="bg-white rounded-2xl border border-slate-200 p-6 hover:shadow-md transition-shadow">
-          <div class="text-4xl mb-4 text-center">🎾</div>
-          <h3 class="text-xl font-bold mb-2 text-center">Balles & Filets</h3>
-          <p class="text-slate-500 text-sm mb-4">Tout le matériel pour jouer au pickleball, en intérieur comme en extérieur.</p>
-          <div class="space-y-3">
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">Franklin X-40 (x12)</span>
-              <span class="text-primary-700 font-bold text-sm">24 &euro;</span>
-            </div>
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">Dura Fast 40 (x12)</span>
-              <span class="text-primary-700 font-bold text-sm">29 &euro;</span>
-            </div>
-            <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl">
-              <span class="font-medium text-sm">Filet portable réglable</span>
-              <span class="text-primary-700 font-bold text-sm">89 &euro;</span>
-            </div>
-          </div>
+      <section class="mt-16 grid md:grid-cols-2 gap-10 md:gap-12 border-t border-line pt-10">
+        <div>
+          <h2 class="display text-2xl">Les chaussures</h2>
+          <p class="mt-4 text-soft leading-7">Des chaussures de tennis ou de sport en salle, selon le sol. Évitez les chaussures de course : leur semelle haute tient mal le pied dans les appuis latéraux. En gymnase, une semelle non marquante est souvent exigée.</p>
+          <p class="mt-5"><a class={link} href={search('chaussures tennis toutes surfaces')} rel="sponsored nofollow noopener" target="_blank">Chaussures de tennis, sur Amazon</a></p>
         </div>
-      </div>
+        <div>
+          <h2 class="display text-2xl">Le filet</h2>
+          <p class="mt-4 text-soft leading-7">Inutile si vous jouez en club. Pour un gymnase ou une allée, un filet mobile doit faire environ 6,70 m de large et mesurer 91,4 cm sur les côtés, 86,4 cm au centre.</p>
+          <ul class="mt-5 space-y-3">
+            <li><a class={link} href="/blog/dimensions-terrain-pickleball/">Toutes les dimensions du terrain</a></li>
+            <li><a class={link} href={search('filet pickleball portable')} rel="sponsored nofollow noopener" target="_blank">Filets mobiles, sur Amazon</a></li>
+          </ul>
+        </div>
+      </section>
 
-      <div class="mt-10 p-5 bg-primary-50 rounded-2xl border border-primary-200 text-center">
-        <p class="text-sm text-primary-800">
-          En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises.
-          Les prix affichés sont indicatifs et peuvent varier.
-        </p>
-      </div>
+      <section class="mt-16 border-t border-line pt-10 max-w-2xl">
+        <h2 class="display text-2xl">Ce qui peut attendre</h2>
+        <p class="mt-4 text-soft leading-7">Le sac dédié, les bandes de plomb, la deuxième raquette. Un surgrip à quelques euros, lui, vaut le coup dès que le manche glisse ou vous paraît trop fin.</p>
+      </section>
     </main>
     <Footer />
   </body>

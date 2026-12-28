@@ -1,50 +1,40 @@
 ---
-title: "Partners : la première docusérie inside pickleball pro débarque le 5 mai"
-description: "Le 5 mai 2026, la PPA lance Partners, la toute première docusérie immersive dans les coulisses du pickleball professionnel. Rivalités réelles, enjeux élevés : le sport entre dans une nouvelle ère."
+title: "Partners : où voir la série sur le pickleball pro"
+description: "Partners, la série documentaire du PPA Tour, est sortie le 5 mai 2026. Six épisodes, gratuits sur YouTube : où la regarder et qui on y suit."
 pubDate: "2026-04-20"
+updatedDate: "2026-12-28"
 category: "actualites"
-heroImage: "../../assets/blog/actualites/partners-docuserie-pickleball-pro-ppa-mai-2026.png"
-tags: ["PPA Tour","Partners docuserie","pickleball professionnel","Carvana PPA","tennis pickleball pro"]
-draft: false
+heroImage: "../../assets/covers/partners.webp"
+tags: ["Partners", "série", "PPA Tour", "documentaire"]
 ---
 
-# Partners : la première docusérie inside pickleball pro débarque le 5 mai
+**Partners compte six épisodes, tous disponibles gratuitement sur la chaîne YouTube du PPA Tour** depuis le 5 mai 2026. La série est aussi annoncée sur Prime Video et PickleballTV, mais je n'ai pas vérifié sa présence dans le catalogue français.
 
-Le pickleball n'est plus seulement un sport. C'est désormais un spectacle à part entière — et à partir du **5 mai 2026**, il aura sa propre docusérie. La **Carvana PPA Tour** vient d'annoncer le lancement de **Partners**, présentée comme la première série documentaire réalisée en immersion totale dans le milieu professionnel du pickleball.
+## De quoi parle la série ?
 
-Le slogan choisi dit tout : *"Les rivalités sont réelles, les enjeux plus élevés que le score."*
+Partners suit les joueurs du circuit professionnel américain pendant une saison. Le titre dit l'essentiel : au pickleball, tout se joue autour du choix du partenaire de double. On y voit les paires se former, se séparer, puis se retrouver face à face.
 
-## Qu'est-ce que Partners ?
+La production est signée Shutterstock Studios, avec Wavelength Productions.
 
-Partners n'est pas un résumé de saison ou un best-of de highlights. C'est une plongée dans les coulisses d'un sport en pleine explosion — des vestiaires aux courts, des conflits de partenaires aux pressions du circuit pro. Le format s'inspire directement des grandes docuséries sportives qui ont transformé la perception du tennis, du golf ou du football américain auprès du grand public.
+## Qui y voit-on ?
 
-Pour le pickleball, c'est une première. Et l'arrivée de ce genre de contenu marque un tournant : le sport est assez mature, assez structuré, assez suivi pour se raconter autrement que par des stats et des tableaux de résultats.
+- **Anna Leigh Waters**, numéro 1 mondiale, qui change de partenaire et bouscule le double dames.
+- **Ben Johns**, qui quitte l'équipe formée avec son frère pour jouer avec **Gabe Tardio**, 19 ans.
+- **Parris Todd et Hunter Johnson**, qui reprennent la compétition après une rupture très médiatisée.
+- **Federico Staksrud**, qui vise le titre en simple aux championnats du monde de Dallas.
+- **Anna Bright**, **Tyra Black** et **Jorja Johnson**, lancées à la poursuite de Waters.
 
-## Pourquoi c'est important pour le pickleball
+## Faut-il connaître le pickleball ?
 
-L'annonce de Partners intervient dans un contexte de croissance accélérée. La saison MLP 2026 est en plein démarrage (le calendrier de Dallas et Columbus vient d'être publié), le Sacramento Open PPA s'est conclu il y a quelques jours, et les enjeux sportifs — qui gagne, qui s'associe avec qui, qui monte ou descend au classement — n'ont jamais été aussi intenses.
+Non. La série mise d'abord sur les personnes. Il est simplement plus agréable de connaître la règle de la kitchen et le principe du double avant de commencer : dix minutes avec les [règles du pickleball](/blog/regles-pickleball-guide-complet/) suffisent.
 
-Une docusérie qui met en scène ces enjeux humains — les dynamiques entre partenaires, les décisions stratégiques en pleine saison, les hauts et les bas d'une carrière pro — va élargir massivement l'audience du sport. Les fans déjà convaincus vont s'y retrouver. Et les curieux, eux, vont accrocher.
+Elle est en anglais. Sur YouTube, essayez les sous-titres traduits automatiquement, avec leurs approximations.
 
-## Les paires à surveiller
+## Et après la série ?
 
-Difficile de savoir qui sera mis en avant dans Partners sans avoir vu les épisodes. Mais quelques paires s'imposent naturellement comme candidats au rôle de protagonistes :
+Partners a été nommée dans la catégorie « Best Episodic Series » de Tribeca X en juin 2026. Pour voir ce que ces joueurs ont fait ensuite, lisez les [résultats du printemps 2026](/blog/ppa-tour-2026-resultats-printemps/).
 
-- **Anna Leigh Waters et Ben Johns** — les références absolues du circuit mixte, récents vainqueurs du Greater Zion Cup (11-5, 11-0, 15-13 en finale)
-- **Anna Bright et Hayden Patriquin** — finalistes à Zion, l'une des associations les plus prometteuses du circuit
-- **Ava Ignatowich** — montante du circuit féminin, connue pour son jeu au kitchen et ses prises de position publiques sur le sport
+## Sources
 
-Le pickleball pro est un monde de relations — et Partners semble fait pour en révéler toute la complexité.
-
-## À retenir
-
-- **Date de lancement** : 5 mai 2026
-- **Produit par** : Carvana PPA Tour
-- **Format** : docusérie (nombre d'épisodes non précisé à ce stade)
-- **Diffusion** : à confirmer — vraisemblablement sur les plateformes partenaires PPA
-
-Gardez le 5 mai en tête. Si vous suivez le pickleball professionnel, Partners va redéfinir la façon dont vous regardez ce sport.
-
----
-
-Retrouvez le calendrier complet de la saison MLP 2026 et les résultats PPA Tour sur **majorleaguepickleball.co** et **ppatour.com**.
+- [Annonce de la sortie, PPA Tour, 5 mai 2026 (en anglais)](https://ppatour.com/partners-the-first-reality-docuseries-inside-professional-pickleball-is-here/)
+- [Nomination à Tribeca X, PPA Tour, 5 juin 2026 (en anglais)](https://ppatour.com/partners-nominated-for-best-episodic-series-at-tribeca-x/)

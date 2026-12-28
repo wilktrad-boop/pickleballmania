@@ -10,7 +10,6 @@ import Header from '../components/Header.astro';
 import { SITE_DESCRIPTION, CATEGORIES } from '../consts';
 
 const all = (await getCollection('blog'))
-  .filter((p) => !p.data.draft)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const START = [
@@ -60,7 +59,7 @@ const rest = all.filter((p) => !START.includes(p.id)).slice(0, 6);
         <div>
           <h2 class="display text-2xl md:text-3xl">Le terrain en un coup d'œil</h2>
           <p class="mt-4 text-soft leading-7">Le pickleball se joue sur 13,41 m par 6,10 m, les dimensions d'un terrain de badminton en double. Le service part en diagonale et doit dépasser la kitchen, la bande de 2,13 m où la volée est interdite.</p>
-          <a href="/blog/regles-pickleball-guide-complet/" class="mt-5 inline-block font-semibold text-court underline underline-offset-4 hover:text-court-dark transition-colors">Comprendre la kitchen et le service</a>
+          <a href="/blog/dimensions-terrain-pickleball/" class="mt-5 inline-block font-semibold text-court underline underline-offset-4 hover:text-court-dark transition-colors">Toutes les dimensions du terrain</a>
         </div>
         <CourtDiagram />
       </section>

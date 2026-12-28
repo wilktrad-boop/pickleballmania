@@ -1,0 +1,36 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { LEGAL, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <BaseHead title={`Politique de confidentialité | ${SITE_TITLE}`} description="Mesure d'audience, liens Amazon et e-mails : les données traitées par Pickleball Mania." />
+  </head>
+  <body>
+    <Header />
+    <main class="max-w-3xl mx-auto px-4 py-8">
+      <Breadcrumbs items={[{ label: 'Confidentialité' }]} />
+      <h1 class="display text-3xl md:text-5xl mb-8">Politique de confidentialité</h1>
+      <div class="prose max-w-none">
+        <p>Le site n'a ni compte, ni formulaire, ni publicité.</p>
+        <h2>Mesure d'audience</h2>
+        <p>Les visites sont comptées avec Rybbit, un outil installé sur un serveur géré par l'éditeur (mesure.timevo.io). Il enregistre les pages vues, le site d'origine, le type d'appareil et le pays. Ces données servent uniquement à améliorer le site.</p>
+        <h2>Liens Amazon</h2>
+        <p>Si vous cliquez sur un lien vers Amazon, vous quittez ce site. Amazon peut alors déposer des cookies selon sa propre politique, notamment pour attribuer la commission.</p>
+        <h2>Hébergement</h2>
+        <p>L'hébergeur, Vercel, traite des données techniques de connexion comme l'adresse IP pour afficher et protéger le site.</p>
+        <h2>E-mails</h2>
+        <p>Si vous m'écrivez, votre adresse et votre message servent seulement à vous répondre.</p>
+        <h2>Vos droits</h2>
+        <p>Vous pouvez demander l'accès à vos données, leur correction ou leur suppression à <a href={`mailto:${LEGAL.email}`}>{LEGAL.email}</a>. Vous pouvez aussi saisir la <a href="https://www.cnil.fr/">CNIL</a>.</p>
+        <p>Responsable du traitement : {LEGAL.publisher}.</p>
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

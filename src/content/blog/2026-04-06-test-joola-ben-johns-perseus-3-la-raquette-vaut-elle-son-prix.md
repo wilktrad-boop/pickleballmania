@@ -1,100 +1,58 @@
 ---
-title: "Test JOOLA Ben Johns Perseus 3 : la raquette vaut-elle son prix ?"
-description: "Test JOOLA Ben Johns Perseus 3 : construction, sensations, puissance et contrôle. La meilleure raquette de pickleball pour joueurs avancés en 2026 ?"
+title: "JOOLA Perseus 3 et 3S : avis sur fiche technique"
+description: "La JOOLA Perseus 3 a perdu son homologation en 2024. Ce qui la distingue de la Perseus 3S Dual, sa fiche technique, et pour qui elle a du sens en 2026."
 pubDate: "2026-04-06"
+updatedDate: "2026-12-28"
 category: "tests"
-heroImage: "../../assets/blog/tests/test-joola-ben-johns-perseus-3-la-raquette-vaut-el.webp"
-tags: ["JOOLA", "Perseus 3", "Ben Johns", "test raquette", "équipement"]
-draft: false
+heroImage: "../../assets/covers/perseus.webp"
+tags: ["JOOLA", "Perseus 3", "Perseus 3S", "raquette"]
+affiliate: true
 ---
 
-Quand JOOLA annonce une nouvelle raquette signée Ben Johns, toute la communauté pickleball retient son souffle. La Perseus 3 est arrivée avec des promesses ambitieuses : plus de contrôle, plus de puissance en surface, et une construction revue de fond en comble. Après plusieurs semaines de jeu intensif, voici notre verdict complet.
+**N'achetez pas la Perseus 3 d'origine si vous comptez jouer en tournoi.** USA Pickleball l'a retirée de sa liste en mai 2024. La version à regarder est la **Perseus 3S Dual**, sortie en octobre 2025 et approuvée par les deux organismes américains.
 
-## Fiche technique de la JOOLA Ben Johns Perseus 3
+Je n'ai pas joué avec cette raquette. Cet avis repose sur sa fiche technique et sur les sources citées en bas de page. Une version précédente de cet article la présentait comme testée et homologuée : c'était inexact.
 
-Avant de rentrer dans le vif du sujet, voici les caractéristiques clés :
+## Que s'est-il passé avec la Perseus 3 ?
 
-- **Poids** : 8,0 – 8,4 oz (226 – 238 g)
-- **Longueur** : 16,5 pouces (41,9 cm)
-- **Largeur** : 7,5 pouces (19,1 cm)
-- **Âme** : Polypropylène honeycomb haute densité
-- **Surface** : Fibre de carbone texturée (Carbon Friction Surface 2.0)
-- **Poignée** : 5,5 pouces, grip octogonal
-- **Prix indicatif** : 220 – 250 € selon revendeur
+En mai 2024, JOOLA a indiqué avoir soumis les mauvaises raquettes à la certification. USA Pickleball a alors retiré de sa liste les modèles concernés, dont la Perseus 3 en 14 et 16 mm. En juin, une nouvelle série de tests ne les a pas rétablis.
 
-La raquette est homologuée USAPA et approuvée pour la compétition — contrairement à [certaines raquettes interdites en compétition](/blog/2026-03-30-raquettes-proton-interdites-par-la-ppa-ce-que-ca-change/) récemment bannies par la PPA.
+JOOLA a ensuite sorti la gamme 3S, puis en octobre 2025 les versions **3S Dual**, approuvées par USA Pickleball et par l'UPA-A, qui gère les circuits professionnels PPA et MLP.
 
-## Construction et qualité de fabrication
+Je n'ai pas trouvé d'annonce de réintégration de la Perseus 3 d'origine. La liste officielle fait foi : vérifiez-la avant un tournoi.
 
-Dès la première prise en main, la Perseus 3 inspire confiance. La finition est impeccable, le grip ferme sans être agressif pour la paume. La surface en carbone texturé CFS 2.0 est l'évolution directe du revêtement de la Perseus 2, avec une texture plus prononcée qui promet plus de spin.
+## Fiche technique de la Perseus 3S 16 mm
 
-Le cadre en T700 carbone confère à la raquette une rigidité remarquable sans sacrifier le confort aux vibrations. Les amateurs de raquettes thermoform apprécieront la solidité de l'ensemble ; les joueurs sensibles aux chocs bénéficient d'un système d'amortissement discret mais efficace intégré dans le manche.
+| Caractéristique | Valeur |
+|---|---|
+| Poids | 221 à 232 g |
+| Longueur | 41,9 cm |
+| Largeur | 19,1 cm |
+| Manche | 14 cm |
+| Épaisseur | 16 mm (existe en 14 mm) |
+| Face | Carbone texturé « Charged Carbon » |
+| Âme | « Propulsion Core » |
 
-## Sensations au jeu
+## Ce que ces chiffres disent
 
-### Au filet — le dink comme terrain de vérité
+**Elle est allongée.** Près de 42 cm de long, c'est de l'allonge et du levier. En contrepartie, la zone de frappe est plus étroite que sur une raquette large.
 
-C'est là que la Perseus 3 révèle vraiment son caractère. La zone de contrôle est généreuse, le toucher précis, et la raquette pardonne les légères maladresses de cadre sans envoyer la balle en dehors. Pour les joueurs qui passent beaucoup de temps à la cuisine, c'est une excellente nouvelle.
+**Le manche est long.** 14 cm permettent un revers à deux mains, utile si vous venez du tennis.
 
-Les dinks croisés avec effet backspin sont particulièrement efficaces grâce à la nouvelle texture CFS 2.0. On sent réellement la différence avec la génération précédente : la balle "mord" davantage sur la surface.
+**La face est rugueuse.** Le carbone texturé accroche la balle et aide à donner de l'effet.
 
-### En fond de court — puissance maîtrisée
+**16 ou 14 mm ?** La 16 mm est plus stable et plus douce. La 14 mm est plus vive dans les échanges rapides au filet.
 
-La Perseus 3 n'est pas une raquette de power brut. Elle n'a pas été conçue pour ça, et c'est assumé. En revanche, la puissance qu'elle délivre est **propre et directionnelle** : les drives filent bas et plats, les smashes sont précis. Aucune dispersion intempestive.
+## Pour qui ?
 
-Pour les joueurs en transition depuis le tennis ou le padel, cette maîtrise de la balle rassurera plus qu'elle ne frustrera.
+Pour un joueur confirmé qui frappe fort, cherche de l'effet et maîtrise déjà son jeu court. Pour une première raquette, elle est chère et peu tolérante : voyez plutôt [comment choisir une raquette pour débuter](/blog/meilleure-raquette-pickleball-debutant-2026/).
 
-### Le service et le retour
+[Chercher la JOOLA Perseus 3S sur Amazon](https://www.amazon.fr/s?k=JOOLA+Perseus+3S+pickleball&tag=pickleball01-21)
 
-Le service slice bénéficie pleinement du spin généré par la surface texturée. On obtient facilement des trajectoires basses avec rebond surprenant — un vrai avantage tactique sur les adversaires qui ne connaissent pas encore la raquette.
+Vérifiez bien le nom complet dans l'annonce : « Perseus 3 », « 3S » et « 3S Dual » sont trois produits différents.
 
-## Pour qui est faite la Perseus 3 ?
+## Sources
 
-Cette raquette s'adresse clairement aux **joueurs de niveau intermédiaire à avancé** (DUPR 3,5 et plus) qui cherchent à améliorer leur jeu de filet et leur précision plutôt que leur puissance brute.
-
-- **Idéale pour** : joueurs contrôle, amateurs de dink, joueurs doubles
-- **Moins adaptée pour** : débutants (le prix est prohibitif), joueurs power qui veulent smasher en priorité
-
-Si vous débutez, consultez plutôt notre guide des [meilleures raquettes pickleball pour débutant en 2026](/blog/meilleure-raquette-pickleball-debutant-2026/) avant d'investir dans ce segment premium.
-
-## Comparatif rapide avec la Perseus 2
-
-| Critère | Perseus 2 | Perseus 3 |
-|---------|-----------|-----------|
-| Spin | Bon | Excellent |
-| Contrôle dink | Très bon | Excellent |
-| Puissance | Moyenne | Bonne |
-| Confort | Bon | Très bon |
-| Prix | ~190 € | ~235 € |
-
-La progression est réelle, mais le différentiel de prix (~45 €) ne se justifie pleinement que si vous jouez 3 fois par semaine ou plus.
-
-## Verdict final
-
-La JOOLA Ben Johns Perseus 3 est une **raquette d'exception pour les joueurs exigeants**. Elle fait ce qu'elle promet : précision chirurgicale, spin généreux, confort en match prolongé. Son seul défaut est son prix, qui la réserve à ceux prêts à investir sérieusement dans leur équipement.
-
-**Note : 9/10**
-
-[Voir la JOOLA Perseus 3 sur Amazon](https://www.amazon.fr/s?k=JOOLA+Ben+Johns+Perseus+3&tag=pickleball01-21)
-
----
-
-### À lire aussi
-
-- [Les 5 meilleures raquettes de pickleball pour débutant en 2026](/blog/meilleure-raquette-pickleball-debutant-2026/)
-- [5 conseils pour améliorer votre dink au pickleball](/blog/5-conseils-ameliorer-dink-pickleball/)
-- [Foam-core vs thermoform : quelle construction choisir ?](/blog/2026-04-11-foam-core-vs-thermoform-raquette/)
-
-
-
----
-
-### Nos recommandations produits
-
-- [Amazon Basics Set de 2 Raquettes de Pickleball Homologuées USAPA avec Cadre en V](https://www.amazon.fr/dp/B0F6CJRQ1V?tag=pickleball01-21) - **43,69 EUR** (4,8/5)
-- [Pickleball Raquette de Governor Los Angeles, certifiée USAP, 42 x 18 cm, 237-245](https://www.amazon.fr/dp/B0GMC9TZQ3?tag=pickleball01-21) - **169,00 EUR**
-- [Amicoson Lot de 4 Raquettes de Pickleball - Ergonomiques en Bois, 8 Balles d'Int](https://www.amazon.fr/dp/B08P3716LC?tag=pickleball01-21) - **32,58 EUR** (4,4/5)
-
----
-
-*Cet article contient des liens d'affiliation. Si vous effectuez un achat via ces liens, nous percevons une petite commission sans coût supplémentaire pour vous. Merci de votre soutien !*
+- [Communiqué sur les raquettes JOOLA retirées, USA Pickleball (en anglais)](https://usapickleball.org/news/usa-pickleball-statement-on-decertified-joola-paddles-and-equipment-testing-standards)
+- [Sortie de la gamme 3S Dual, The Kitchen (en anglais)](https://thekitchenpickle.com/blogs/gear/joola-releases-dual-certified-3s-series-pickleball-paddles)
+- [Fiche Perseus 3S 16 mm, Pickleball Central (en anglais)](https://pickleballcentral.com/joola-ben-johns-perseus-3s-16mm-pickleball-paddle/)
