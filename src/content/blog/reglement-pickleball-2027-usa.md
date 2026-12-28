@@ -1,11 +1,10 @@
 ---
-title: "Pickleball : ce qui change aux États-Unis au 1er janvier 2027"
+title: "Pickleball 2027 : ce qui change aux États-Unis"
 description: "Coaching entre les échanges, balle soufflée interdite, réclamations plus rapides : le règlement américain 2027 et ce qu'il change, ou non, en France."
-pubDate: "2026-12-29"
+pubDate: "2026-12-28"
 category: "actualites"
 heroImage: "../../assets/covers/actu-regles-2027.webp"
 tags: ["règlement 2027", "USA Pickleball", "États-Unis", "FFT"]
-draft: true
 ---
 
 À partir du 1er janvier, un entraîneur pourra vous parler **entre deux échanges** dans les tournois américains. Et souffler sur la balle devient une faute écrite noir sur blanc. USA Pickleball a publié son règlement 2027 : 112 propositions déposées, 50 adoptées, selon The Dink.

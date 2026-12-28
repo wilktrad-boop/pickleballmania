@@ -1,11 +1,10 @@
 ---
-title: "US Open de pickleball : 20 places pour des Français en 2027"
+title: "US Open de pickleball : 20 places pour des Français"
 description: "Un accord de trois ans entre la FFT et l'US Open invite 20 Français par an au plus grand tournoi du monde, en Floride. Dates et ce qu'on sait."
-pubDate: "2026-12-30"
+pubDate: "2026-12-28"
 category: "actualites"
 heroImage: "../../assets/covers/actu-us-open.webp"
 tags: ["US Open", "Floride", "FFT", "tournoi"]
-draft: true
 ---
 
 Vingt Français seront invités à jouer l'US Open de pickleball à **Naples, en Floride, du 17 au 24 avril 2027**. La Fédération française de tennis a signé pour cela un accord de trois ans avec l'organisateur américain.

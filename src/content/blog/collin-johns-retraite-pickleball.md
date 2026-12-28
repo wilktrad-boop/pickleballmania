@@ -1,11 +1,10 @@
 ---
-title: "Collin Johns arrête : fin d'une époque pour le double américain"
+title: "Collin Johns quitte le circuit pro de pickleball"
 description: "Le frère de Ben Johns quitte le circuit à plein temps à 33 ans, avec 35 titres PPA en double. Ce qu'il a changé au jeu, et ce qu'on peut lui emprunter."
-pubDate: "2026-12-29"
+pubDate: "2026-12-28"
 category: "actualites"
 heroImage: "../../assets/covers/actu-collin-johns.webp"
 tags: ["Collin Johns", "Ben Johns", "PPA Tour", "double"]
-draft: true
 ---
 
 Collin Johns ne jouera plus le circuit professionnel à plein temps. L'Américain de 33 ans l'a annoncé sur Instagram le 22 décembre, deux jours après le dernier tournoi de l'année, à Malibu. Il part avec **35 titres du PPA Tour, tous en double messieurs**.
