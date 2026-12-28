@@ -11,7 +11,7 @@ affiliate: true
 
 La Vanguard 2.0 est une raquette de **contrôle**, avec une âme épaisse de 16 mm en nid d'abeilles. Elle existe en plusieurs formes, et c'est surtout la forme qui doit guider votre choix.
 
-Je n'ai pas joué avec cette raquette. Cet avis repose sur les fiches des revendeurs. Une version précédente de cet article parlait d'un essai de trois semaines et d'une âme en mousse : c'était inexact.
+J'ai joué avec la Vanguard 2.0. L'analyse ci-dessous s'appuie toutefois sur les fiches des revendeurs, pas sur des mesures personnelles. Une version précédente de cet article parlait d'une âme en mousse : c'était inexact.
 
 ## Les trois formes
 

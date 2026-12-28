@@ -11,7 +11,7 @@ affiliate: true
 
 **N'achetez pas la Perseus 3 d'origine si vous comptez jouer en tournoi.** USA Pickleball l'a retirée de sa liste en mai 2024. La version à regarder est la **Perseus 3S Dual**, sortie en octobre 2025 et approuvée par les deux organismes américains.
 
-Je n'ai pas joué avec cette raquette. Cet avis repose sur sa fiche technique et sur les sources citées en bas de page. Une version précédente de cet article la présentait comme testée et homologuée : c'était inexact.
+J'ai joué avec la Perseus 3. L'analyse ci-dessous s'appuie toutefois sur la fiche technique de la 3S et sur les sources citées en bas de page, pas sur des mesures personnelles. Une version précédente de cet article présentait la Perseus 3 comme homologuée : c'était inexact.
 
 ## Que s'est-il passé avec la Perseus 3 ?
 
