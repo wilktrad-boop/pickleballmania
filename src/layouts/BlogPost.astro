@@ -10,9 +10,10 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { SITE_TITLE, CATEGORIES, type CategoryKey } from '../consts';
 
-type Props = CollectionEntry<'blog'>['data'] & { id: string };
+type Props = CollectionEntry<'blog'>['data'] & { id: string; headings?: { depth: number; slug: string; text: string }[] };
 
-const { id, title, description, pubDate, updatedDate, heroImage, category, tags } = Astro.props;
+const { id, title, description, pubDate, updatedDate, heroImage, category, headings = [] } = Astro.props;
+const toc = headings.filter((h) => h.depth === 2);
 
 const catLabel = CATEGORIES[category as CategoryKey]?.label ?? category;
 
@@ -58,53 +59,53 @@ const jsonLd = {
     />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
-  <body class="bg-slate-50 text-slate-900">
+  <body>
     <Header />
-    <main class="max-w-3xl mx-auto px-4 py-8">
+    <main class="max-w-6xl mx-auto px-4 py-8">
       <Breadcrumbs items={[
         { label: catLabel, href: `/categorie/${category}/` },
         { label: title },
       ]} />
 
       <article>
+        <header class="max-w-3xl">
+          <CategoryBadge category={category} linked />
+          <h1 class="display text-3xl md:text-5xl mt-4">{title.replace(/ ([:?!])/g, '\u00a0$1')}</h1>
+          <p class="mt-5 text-lg leading-7 text-soft">{description}</p>
+          <p class="mt-4 text-sm text-muted">
+            {updatedDate ? <>Mis à jour le <FormattedDate date={updatedDate} /></> : <>Publié le <FormattedDate date={pubDate} /></>}
+          </p>
+        </header>
+
         {heroImage && (
-          <div class="rounded-2xl overflow-hidden mb-8">
-            <Image width={1020} height={510} src={heroImage} alt={title} class="w-full" />
-          </div>
+          <figure class="mt-8">
+            <Image width={1200} height={600} src={heroImage} alt="" class="w-full aspect-[2/1] object-cover rounded-xl" />
+            <figcaption class="mt-2 text-sm text-muted">Illustration générée par IA</figcaption>
+          </figure>
         )}
 
-        <div class="mb-8">
-          <div class="flex items-center gap-3 mb-4">
-            <CategoryBadge category={category} linked />
-            <FormattedDate date={pubDate} />
-            {updatedDate && (
-              <span class="text-sm text-slate-400 italic">
-                (mis à jour le <FormattedDate date={updatedDate} />)
-              </span>
-            )}
+        <div class="mt-10 lg:grid lg:grid-cols-[minmax(0,44rem)_15rem] lg:justify-between lg:gap-12">
+          <div class="prose max-w-none min-w-0">
+            <slot />
           </div>
-          <h1 class="text-3xl md:text-4xl font-bold leading-tight text-slate-900">{title}</h1>
-          {tags && tags.length > 0 && (
-            <div class="flex flex-wrap gap-2 mt-4">
-              {tags.map((tag: string) => (
-                <span class="text-xs bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">{tag}</span>
-              ))}
-            </div>
+          {toc.length > 2 && (
+            <nav aria-label="Sommaire" class="hidden lg:block">
+              <div class="sticky top-24">
+                <p class="text-sm font-semibold mb-3">Dans cet article</p>
+                <ol class="space-y-2 text-sm leading-5">
+                  {toc.map((h) => <li><a href={`#${h.slug}`} class="text-soft hover:text-court transition-colors">{h.text}</a></li>)}
+                </ol>
+              </div>
+            </nav>
           )}
-        </div>
-
-        <div class="prose max-w-none">
-          <slot />
         </div>
       </article>
 
       {relatedPosts.length > 0 && (
-        <section class="mt-16 pt-10 border-t border-slate-200">
-          <h2 class="text-xl font-bold mb-6">Articles similaires</h2>
+        <section class="mt-16 pt-10 border-t border-line">
+          <h2 class="display text-2xl mb-6">À lire ensuite</h2>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {relatedPosts.map(post => (
-              <ArticleCard post={post} />
-            ))}
+            {relatedPosts.map(post => <ArticleCard post={post} />)}
           </div>
         </section>
       )}

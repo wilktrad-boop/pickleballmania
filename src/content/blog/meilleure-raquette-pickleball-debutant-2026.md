@@ -3,7 +3,7 @@ title: "Top 5 raquettes pickleball débutant 2026"
 description: "Quelle raquette pickleball choisir pour débuter en 2026 ? Notre top 5 avec prix, poids et conseils : HEAD, JOOLA, Selkirk, Franklin, Onix. Guide complet."
 pubDate: "2026-03-19"
 category: "equipement"
-heroImage: "../../assets/blog/equipement/top-5-raquettes-pickleball-debutant-2026.webp"
+heroImage: "../../assets/covers/raquette-debutant.webp"
 tags: ["raquette pickleball", "débutant", "guide achat"]
 draft: false
 ---

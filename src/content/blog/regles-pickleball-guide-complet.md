@@ -3,7 +3,7 @@ title: "Les règles du pickleball : tout comprendre"
 description: "Toutes les règles du pickleball expliquées simplement : service, kitchen, score en 3 chiffres, règle des 2 rebonds et fautes. Guide complet pour débutants."
 pubDate: "2026-03-18"
 category: "debuter"
-heroImage: "../../assets/blog/debuter/les-regles-du-pickleball-tout-comprendre.webp"
+heroImage: "../../assets/covers/regles-pickleball.webp"
 tags: ["règles", "débutant", "kitchen", "service"]
 draft: false
 ---

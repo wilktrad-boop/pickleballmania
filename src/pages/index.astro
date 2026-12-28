@@ -1,109 +1,86 @@
 ---
+import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
+import hero from '../assets/covers/hero.webp';
 import ArticleCard from '../components/ArticleCard.astro';
-import { SITE_DESCRIPTION, SITE_TITLE, CATEGORIES, type CategoryKey } from '../consts';
+import BaseHead from '../components/BaseHead.astro';
+import CourtDiagram from '../components/CourtDiagram.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, CATEGORIES } from '../consts';
 
-const posts = (await getCollection('blog'))
-  .filter(p => !p.data.draft)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 6);
+const all = (await getCollection('blog'))
+  .filter((p) => !p.data.draft)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const START = [
+  'regles-pickleball-guide-complet',
+  '2026-04-10-comment-compter-les-points-au-pickleball-guide-complet',
+  'meilleure-raquette-pickleball-debutant-2026',
+  '5-conseils-ameliorer-dink-pickleball',
+];
+const start = START.map((id) => all.find((p) => p.id === id)).filter((p) => p !== undefined);
+const rest = all.filter((p) => !START.includes(p.id)).slice(0, 6);
 ---
 
 <!doctype html>
 <html lang="fr">
   <head>
-    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+    <BaseHead title="Pickleball Mania : règles, technique et raquettes" description={SITE_DESCRIPTION} />
   </head>
-  <body class="bg-slate-50 text-slate-900">
+  <body>
     <Header />
     <main>
-
-      <!-- Hero -->
-      <section class="bg-gradient-to-br from-primary-700 via-primary-600 to-primary-800 text-white py-20">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-          <p class="text-primary-200 text-sm font-medium mb-4 uppercase tracking-wide">
-            Le sport n&deg;1 en croissance mondiale
-          </p>
-          <h1 class="text-4xl md:text-5xl font-bold mb-4">
-            Pickleball Mania
-          </h1>
-          <p class="text-xl text-primary-100 mb-10 max-w-2xl mx-auto">
-            Actualités, guides, tests et conseils pour les joueurs de pickleball francophones.
-          </p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="/blog/"
-              class="bg-white text-primary-700 font-bold py-3 px-8 rounded-xl hover:bg-primary-50 transition-colors"
-            >
-              Tous les articles &rarr;
-            </a>
-            <a
-              href="/categorie/debuter/"
-              class="bg-primary-500/30 text-white font-bold py-3 px-8 rounded-xl border border-primary-400/40 hover:bg-primary-500/50 transition-colors"
-            >
-              Guide débutant
-            </a>
+      <section class="relative isolate overflow-hidden bg-court-dark text-white">
+        <Image src={hero} alt="" widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" class="absolute inset-0 -z-10 w-full h-full object-cover object-right" />
+        <div class="absolute inset-0 -z-10 bg-court-dark/70 md:bg-court-dark/25"></div>
+        <div class="max-w-6xl mx-auto px-4 py-20 md:pt-28 md:pb-36">
+          <h1 class="display text-4xl md:text-6xl max-w-2xl">Apprendre le pickleball, du premier service au premier tournoi</h1>
+          <p class="mt-6 max-w-lg text-lg leading-7 text-white/90">Les règles, les coups et le matériel, expliqués en français pour celles et ceux qui débutent ou qui viennent du tennis et du padel.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="/blog/regles-pickleball-guide-complet/" class="inline-flex items-center h-12 px-5 rounded-lg bg-white text-ink font-semibold hover:bg-raised transition-colors">Lire les règles</a>
+            <a href="/blog/meilleure-raquette-pickleball-debutant-2026/" class="inline-flex items-center h-12 px-5 rounded-lg border border-white/50 font-semibold hover:bg-white/10 transition-colors">Choisir une raquette</a>
           </div>
         </div>
+        <p class="absolute right-4 bottom-3 text-xs text-white/80">Image générée par IA</p>
       </section>
 
-      <!-- Categories -->
-      <section class="max-w-6xl mx-auto px-4 -mt-8">
-        <div class="grid grid-cols-2 md:grid-cols-5 gap-3">
-          {Object.entries(CATEGORIES).map(([key, cat]) => (
-            <a
-              href={key === 'equipement' ? '/equipement/' : `/categorie/${key}/`}
-              class="bg-white rounded-xl p-4 text-center border border-slate-200 hover:border-primary-300 hover:shadow-md transition-all"
-            >
-              <div class={`w-3 h-3 rounded-full ${cat.colorDot} mx-auto mb-2`}></div>
-              <span class="text-sm font-medium text-slate-700">{cat.label}</span>
-            </a>
+      <section class="max-w-6xl mx-auto px-4 pt-16 md:pt-20">
+        <h2 class="display text-2xl md:text-3xl mb-6">Par où commencer</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {start.slice(0, 1).map((post) => <ArticleCard post={post} lead />)}
+          {start.slice(1, 2).map((post) => <ArticleCard post={post} />)}
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+          {start.slice(2).map((post) => <ArticleCard post={post} />)}
+        </div>
+      </section>
+
+      <section class="max-w-6xl mx-auto px-4 pt-20 grid md:grid-cols-[1fr_1.7fr] gap-10 md:items-center">
+        <div>
+          <h2 class="display text-2xl md:text-3xl">Le terrain en un coup d'œil</h2>
+          <p class="mt-4 text-soft leading-7">Le pickleball se joue sur 13,41 m par 6,10 m, les dimensions d'un terrain de badminton en double. Le service part en diagonale et doit dépasser la kitchen, la bande de 2,13 m où la volée est interdite.</p>
+          <a href="/blog/regles-pickleball-guide-complet/" class="mt-5 inline-block font-semibold text-court underline underline-offset-4 hover:text-court-dark transition-colors">Comprendre la kitchen et le service</a>
+        </div>
+        <CourtDiagram />
+      </section>
+
+      <section class="max-w-6xl mx-auto px-4 pt-20">
+        <div class="flex items-baseline justify-between gap-4 mb-4">
+          <h2 class="display text-2xl md:text-3xl">Autres articles</h2>
+          <a href="/blog/" class="shrink-0 font-semibold text-court underline underline-offset-4 hover:text-court-dark transition-colors">Tout voir</a>
+        </div>
+        <ul class="border-t border-line">
+          {rest.map((p) => (
+            <li class="border-b border-line">
+              <a href={`/blog/${p.id}/`} class="group grid md:grid-cols-[10rem_1fr] gap-1 md:gap-6 py-4">
+                <span class="text-sm leading-6 text-muted">{CATEGORIES[p.data.category].label}</span>
+                <span class="font-medium leading-6 group-hover:text-court transition-colors">{p.data.title}</span>
+              </a>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
-
-      <!-- Latest articles -->
-      <section class="max-w-6xl mx-auto px-4 py-16">
-        <div class="flex items-center justify-between mb-8">
-          <h2 class="text-2xl font-bold">Derniers articles</h2>
-          <a href="/blog/" class="text-primary-600 hover:text-primary-700 text-sm font-medium transition-colors">
-            Voir tout &rarr;
-          </a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {posts.map((post) => (
-            <ArticleCard post={post} />
-          ))}
-        </div>
-      </section>
-
-      <!-- Equipment section -->
-      <section class="bg-white border-y border-slate-200 py-16">
-        <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-2xl font-bold mb-8 text-center">Équipement populaire</h2>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <a href="/equipement/" class="group p-6 rounded-2xl text-center border border-slate-200 hover:border-primary-300 hover:shadow-md transition-all">
-              <div class="text-4xl mb-3">🏓</div>
-              <h3 class="text-lg font-bold mb-2 text-slate-900 group-hover:text-primary-700 transition-colors">Raquettes</h3>
-              <p class="text-slate-500 text-sm">Les meilleures raquettes testées et approuvées.</p>
-            </a>
-            <a href="/equipement/" class="group p-6 rounded-2xl text-center border border-slate-200 hover:border-primary-300 hover:shadow-md transition-all">
-              <div class="text-4xl mb-3">👟</div>
-              <h3 class="text-lg font-bold mb-2 text-slate-900 group-hover:text-primary-700 transition-colors">Chaussures</h3>
-              <p class="text-slate-500 text-sm">Chaussures indoor et outdoor pour le pickleball.</p>
-            </a>
-            <a href="/equipement/" class="group p-6 rounded-2xl text-center border border-slate-200 hover:border-primary-300 hover:shadow-md transition-all">
-              <div class="text-4xl mb-3">🎾</div>
-              <h3 class="text-lg font-bold mb-2 text-slate-900 group-hover:text-primary-700 transition-colors">Balles & Filets</h3>
-              <p class="text-slate-500 text-sm">Tout l'équipement pour jouer partout.</p>
-            </a>
-          </div>
-        </div>
-      </section>
-
     </main>
     <Footer />
   </body>

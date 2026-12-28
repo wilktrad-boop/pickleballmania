@@ -3,7 +3,7 @@ title: "Comment compter les points au pickleball : guide complet"
 description: "Règles de comptage des points au pickleball expliquées simplement : service, rally scoring, doubles et singles. Guide illustré avec exemples concrets."
 pubDate: "2026-04-10"
 category: "debuter"
-heroImage: "../../assets/blog/debuter/comment-compter-les-points-au-pickleball-guide-com.webp"
+heroImage: "../../assets/covers/comment-compter-les-points.webp"
 tags: ["règles", "scoring", "points", "débutant", "guide"]
 draft: false
 ---
@@ -57,13 +57,14 @@ Voici comment se déroule un début de partie typique :
 
 | Annonce | Situation |
 |---------|-----------|
-| 0-0-2 | Début : équipe A sert (serveur unique) |
-| 0-0 (side-out) | Équipe A perd → service à équipe B |
-| 1-0-1 | Équipe B gagne l'échange → 1 point, serveur 1 |
-| 1-0-2 | Équipe B perd → serveur 2 prend le relais |
-| 1-1-1 | Équipe B gagne → 1-1, serveur 1 de l'équipe B sert |
-| Side-out | Équipe B perd les 2 services → retour équipe A |
-| 1-1-1 | Équipe A sert maintenant, serveur 1 |
+| 0-0-2 | L'équipe A commence, avec un seul serveur |
+| Side-out | A perd l'échange, le service passe à B |
+| 0-0-1 | B sert avec son serveur 1 |
+| 1-0-1 | B gagne l'échange et marque, le même joueur ressert |
+| 1-0-2 | B perd l'échange, son serveur 2 prend le relais |
+| Side-out | B perd encore, le service revient à A |
+| 0-1-1 | A sert : 0 pour A, 1 pour B, serveur 1 |
+| 1-1-1 | A gagne l'échange et égalise |
 
 ## Jusqu'à combien de points joue-t-on ?
 

@@ -3,7 +3,7 @@ title: "5 conseils pour améliorer votre dink au pickleball"
 description: "Le dink est le coup le plus important au pickleball. Découvrez 5 conseils pratiques pour maîtriser ce geste technique essentiel et améliorer votre jeu au filet."
 pubDate: "2026-03-17"
 category: "conseils"
-heroImage: "../../assets/blog/conseils/5-conseils-pour-ameliorer-votre-dink-au-pickleball.webp"
+heroImage: "../../assets/covers/dink.webp"
 tags: ["technique", "dink", "entraînement", "progression"]
 draft: false
 ---

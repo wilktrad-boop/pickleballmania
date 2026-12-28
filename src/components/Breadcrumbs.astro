@@ -23,15 +23,15 @@ const jsonLd = {
 };
 ---
 
-<nav aria-label="Fil d'ariane" class="text-sm text-slate-500 mb-6">
+<nav aria-label="Fil d'ariane" class="text-sm text-muted mb-6">
   <ol class="flex flex-wrap items-center gap-1">
     {allItems.map((item, i) => (
       <li class="flex items-center gap-1">
-        {i > 0 && <span class="text-slate-300">/</span>}
+        {i > 0 && <span class="text-muted">/</span>}
         {item.href && i < allItems.length - 1 ? (
-          <a href={item.href} class="hover:text-primary-600 transition-colors">{item.label}</a>
+          <a href={item.href} class="hover:text-court transition-colors">{item.label}</a>
         ) : (
-          <span class="text-slate-700 font-medium">{item.label}</span>
+          <span class="text-ink">{item.label}</span>
         )}
       </li>
     ))}

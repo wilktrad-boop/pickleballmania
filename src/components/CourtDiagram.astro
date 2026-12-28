@@ -1,0 +1,33 @@
+---
+// Terrain à l'échelle : 50 px = 1 m. 13,41 x 6,10 m, zone de non-volée de 2,13 m.
+const L = 670.5, W = 305, K = 106.5, x0 = 40, y0 = 48;
+const net = x0 + L / 2;
+---
+<svg viewBox="0 0 750.5 430" role="img" aria-labelledby="court-t court-d" class="block w-full h-auto">
+  <title id="court-t">Schéma d'un terrain de pickleball à l'échelle</title>
+  <desc id="court-d">13,41 m de long sur 6,10 m de large, avec une zone de non-volée de 2,13 m de chaque côté du filet.</desc>
+  <rect x="0" y="0" width="750.5" height="430" rx="16" fill="#0b523f" />
+  <rect x={x0} y={y0} width={L} height={W} fill="#0f6b52" />
+  <rect x={net - K} y={y0} width={K * 2} height={W} fill="#2b8468" />
+  <g fill="none" stroke="#fff" stroke-width="3">
+    <rect x={x0} y={y0} width={L} height={W} />
+    <path d={`M${net - K} ${y0}v${W}M${net + K} ${y0}v${W}M${x0} ${y0 + W / 2}H${net - K}M${net + K} ${y0 + W / 2}H${x0 + L}`} />
+  </g>
+  <path d={`M${net} ${y0 - 14}v${W + 28}`} stroke="#fff" stroke-width="2" stroke-dasharray="3 4" />
+  <g fill="#fff" font-size="19" font-weight="500" text-anchor="middle">
+    <text x={net} y="24">Filet</text>
+    <text x={net - K / 2} y={y0 + 30}>Kitchen</text>
+    <text x={net + K / 2} y={y0 + 30}>Kitchen</text>
+    <text x={net - K / 2} y={y0 + 52}>2,13 m</text>
+    <text x={net + K / 2} y={y0 + 52}>2,13 m</text>
+    <text x={x0 + 114} y={y0 + W / 2 - 18}>Service gauche</text>
+    <text x={x0 + 114} y={y0 + W - 18}>Service droit</text>
+    <text x={x0 + L - 114} y={y0 + W / 2 - 18}>Service droit</text>
+    <text x={x0 + L - 114} y={y0 + W - 18}>Service gauche</text>
+    <text x={net} y="415">13,41 m</text>
+    <text transform={`translate(24 ${y0 + W / 2}) rotate(-90)`}>6,10 m</text>
+  </g>
+  <path d={`M${x0} 384v16M${x0 + L} 384v16M${x0} 392H${x0 + L}`} stroke="#fff" stroke-opacity=".6" stroke-width="1.5" />
+  <path d={`M${x0 + 8} ${y0 + W * 0.75 + 30}L${x0 + L - 70} ${y0 + W / 4 - 24}`} stroke="#f0df45" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round" />
+  <circle cx={x0 + L - 66} cy={y0 + W / 4 - 25} r="8" fill="#f0df45" />
+</svg>
