@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
-import { getCollection, type CollectionEntry } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import { getPosts } from '../posts';
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -13,13 +14,13 @@ import { SITE_TITLE, CATEGORIES, type CategoryKey } from '../consts';
 
 type Props = CollectionEntry<'blog'>['data'] & { id: string; headings?: { depth: number; slug: string; text: string }[] };
 
-const { id, title, description, pubDate, updatedDate, heroImage, category, affiliate, diagram, headings = [] } = Astro.props;
+const { id, title, description, pubDate, updatedDate, heroImage, category, affiliate, diagram, draft, headings = [] } = Astro.props;
 const toc = headings.filter((h) => h.depth === 2);
 
 const catLabel = CATEGORIES[category as CategoryKey]?.label ?? category;
 
 // Related posts (same category, exclude current)
-const allPosts = await getCollection('blog');
+const allPosts = await getPosts();
 const relatedPosts = allPosts
   .filter(p => p.id !== id)
   .sort((a, b) => Number(b.data.category === category) - Number(a.data.category === category) || b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -76,6 +77,7 @@ const jsonLd = {
           <p class="mt-4 text-sm text-muted">
             {updatedDate ? <>Mis à jour le <FormattedDate date={updatedDate} /></> : <>Publié le <FormattedDate date={pubDate} /></>}
           </p>
+          {draft && <p class="mt-2 text-sm font-semibold text-court">Brouillon : visible en local seulement</p>}
           {affiliate && <p class="mt-2 text-sm text-muted">Article avec liens affiliés : en tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous.</p>}
         </header>
 

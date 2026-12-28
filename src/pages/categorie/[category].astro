@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { getPosts } from '../../posts';
 import ArticleCard from '../../components/ArticleCard.astro';
 import BaseHead from '../../components/BaseHead.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
@@ -14,7 +14,7 @@ export function getStaticPaths() {
 
 const category = Astro.params.category as CategoryKey;
 const { label, description } = CATEGORIES[category];
-const posts = (await getCollection('blog', (p) => p.data.category === category))
+const posts = (await getPosts()).filter((p) => p.data.category === category)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 

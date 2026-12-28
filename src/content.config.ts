@@ -15,6 +15,7 @@ const blog = defineCollection({
 			tags: z.array(z.string()).default([]),
 			affiliate: z.boolean().default(false),
 			diagram: z.boolean().default(false),
+			draft: z.boolean().default(false),
 			author: z.string().default('Pickleball Mania'),
 			affiliateProducts: z.array(z.object({
 				name: z.string(),

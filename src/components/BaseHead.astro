@@ -9,6 +9,7 @@ interface Props {
 	title: string;
 	description: string;
 	image?: ImageMetadata;
+	noindex?: boolean;
 	article?: {
 		publishedTime?: string;
 		modifiedTime?: string;
@@ -17,7 +18,7 @@ interface Props {
 }
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const { title, description, image = FallbackImage, article } = Astro.props;
+const { title, description, image = FallbackImage, noindex = false, article } = Astro.props;
 const ogType = article ? 'article' : 'website';
 ---
 
@@ -36,6 +37,9 @@ const ogType = article ? 'article' : 'website';
 	href={new URL('rss.xml', Astro.site)}
 />
 <meta name="generator" content={Astro.generator} />
+
+<!-- Grandes images autorisées dans Google Discover -->
+<meta name="robots" content={noindex ? 'noindex' : 'max-image-preview:large'} />
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />
