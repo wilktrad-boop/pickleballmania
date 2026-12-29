@@ -7,6 +7,7 @@ import BaseHead from '../components/BaseHead.astro';
 import CourtDiagram from '../components/CourtDiagram.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import HeroVideo from '../components/HeroVideo.astro';
 import { SITE_DESCRIPTION, CATEGORIES } from '../consts';
 
 const all = (await getPosts())
@@ -31,17 +32,24 @@ const rest = all.filter((p) => !START.includes(p.id)).slice(0, 6);
     <Header />
     <main>
       <section class="relative isolate overflow-hidden bg-court-dark text-white">
-        <Image src={hero} alt="" widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" class="absolute inset-0 -z-10 w-full h-full object-cover object-right" />
-        <div class="absolute inset-0 -z-10 bg-court-dark/70 md:bg-court-dark/25"></div>
-        <div class="max-w-6xl mx-auto px-4 py-20 md:pt-28 md:pb-36">
-          <h1 class="display text-4xl md:text-6xl max-w-2xl">Apprendre le pickleball, du premier service au premier tournoi</h1>
-          <p class="mt-6 max-w-lg text-lg leading-7 text-white/90">Les règles, les coups et le matériel, expliqués en français pour celles et ceux qui débutent ou qui viennent du tennis et du padel.</p>
-          <div class="mt-8 flex flex-wrap gap-3">
-            <a href="/blog/regles-pickleball-guide-complet/" class="inline-flex items-center h-12 px-5 rounded-lg bg-white text-ink font-semibold hover:bg-raised transition-colors">Lire les règles</a>
-            <a href="/blog/meilleure-raquette-pickleball-debutant-2026/" class="inline-flex items-center h-12 px-5 rounded-lg border border-white/50 font-semibold hover:bg-white/10 transition-colors">Choisir une raquette</a>
+        <!-- Photo sous 1024 px seulement : au-delà, la vidéo la remplace et la photo n'est pas téléchargée. -->
+        <picture class="lg:hidden">
+          <source media="(min-width: 1024px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
+          <Image src={hero} alt="" widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" class="absolute inset-0 -z-10 w-full h-full object-cover object-right" />
+        </picture>
+        <div class="absolute inset-0 -z-10 bg-court-dark/70 md:bg-court-dark/25 lg:hidden"></div>
+        <div class="max-w-6xl mx-auto px-4 py-20 md:pt-28 md:pb-36 lg:py-20 lg:grid lg:grid-cols-[28rem_minmax(0,1fr)] xl:grid-cols-[35rem_minmax(0,1fr)] lg:items-center lg:gap-6">
+          <div>
+            <h1 class="display text-4xl md:text-6xl lg:text-5xl xl:text-6xl max-w-2xl">Apprendre le pickleball, du premier service au premier tournoi</h1>
+            <p class="mt-6 max-w-lg text-lg leading-7 text-white/90">Les règles, les coups et le matériel, expliqués en français pour celles et ceux qui débutent ou qui viennent du tennis et du padel.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="/blog/regles-pickleball-guide-complet/" class="inline-flex items-center h-12 px-5 rounded-lg bg-white text-ink font-semibold hover:bg-raised transition-colors">Lire les règles</a>
+              <a href="/blog/meilleure-raquette-pickleball-debutant-2026/" class="inline-flex items-center h-12 px-5 rounded-lg border border-white/50 font-semibold hover:bg-white/10 transition-colors">Choisir une raquette</a>
+            </div>
           </div>
+          <HeroVideo />
         </div>
-        <p class="absolute right-4 bottom-3 text-xs text-white/80">Image générée par IA</p>
+        <p class="absolute right-4 bottom-3 text-xs text-white/80 lg:hidden">Image générée par IA</p>
       </section>
 
       <section class="max-w-6xl mx-auto px-4 pt-16 md:pt-20">
