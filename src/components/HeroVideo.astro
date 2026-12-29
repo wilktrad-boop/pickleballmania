@@ -1,0 +1,82 @@
+---
+// Boucle en pâte à modeler du hero, sur ordinateur seulement (1024 px et plus).
+// En dessous, rien n'est téléchargé : ni la vidéo, ni l'image fixe.
+// L'image fixe reste affichée pendant le chargement et quand les animations sont réduites.
+const VIDE = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+---
+
+<div class="hero-video" data-hero-video aria-hidden="true">
+  <picture>
+    <source media="(min-width: 1024px)" srcset="/hero/filet.webp" type="image/webp" />
+    <img src={VIDE} alt="" width="960" height="640" fetchpriority="high" />
+  </picture>
+</div>
+
+<style>
+  .hero-video { display: none; }
+
+  @media (min-width: 1024px) {
+    .hero-video {
+      display: block;
+      position: relative;
+      aspect-ratio: 3 / 2;
+      /* Sur grand écran, déborde un peu du conteneur vers la droite. */
+      margin-right: clamp(-7rem, (72rem - 100vw) / 2, 0rem);
+      /* Le fond de la vidéo est celui du hero, à un niveau près : le masque efface cet écart. */
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 3.5%, #000 96.5%, transparent), linear-gradient(transparent, #000 3%, #000 97%, transparent);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(90deg, transparent, #000 3.5%, #000 96.5%, transparent), linear-gradient(transparent, #000 3%, #000 97%, transparent);
+      mask-composite: intersect;
+    }
+    .hero-video img,
+    .hero-video :global(video) {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .hero-video :global(video) { opacity: 0; }
+    .hero-video :global(video[data-joue]) { opacity: 1; }
+  }
+</style>
+
+<script>
+  const cadre = document.querySelector<HTMLElement>('[data-hero-video]');
+  const large = matchMedia('(min-width: 1024px)');
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)');
+  // La boucle démarre sur la pose de l'image fixe : pas de saut au chargement.
+  const DEPART = 3.5;
+  let video: HTMLVideoElement | null = null;
+
+  function monter() {
+    if (!cadre) return;
+    if (!large.matches || reduit.matches) {
+      video?.remove();
+      video = null;
+      return;
+    }
+    if (video) return;
+    const v = document.createElement('video');
+    v.muted = true;
+    v.loop = true;
+    v.playsInline = true;
+    v.preload = 'auto';
+    v.tabIndex = -1;
+    for (const [ext, type] of [['webm', 'video/webm'], ['mp4', 'video/mp4']]) {
+      const s = document.createElement('source');
+      s.src = `/hero/filet.${ext}`;
+      s.type = type;
+      v.append(s);
+    }
+    v.addEventListener('loadedmetadata', () => { v.currentTime = DEPART; }, { once: true });
+    v.addEventListener('seeked', () => { v.play().catch(() => {}); }, { once: true });
+    v.addEventListener('playing', () => { v.dataset.joue = ''; }, { once: true });
+    cadre.append(v);
+    video = v;
+  }
+
+  monter();
+  large.addEventListener('change', monter);
+  reduit.addEventListener('change', monter);
+</script>
